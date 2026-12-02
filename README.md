@@ -1,128 +1,47 @@
 # NER-CCKS-26
 
-[中文说明](README_zh.md) · [Reproducibility](docs/REPRODUCIBILITY.md) · [Paper scaffold](paper/README.md)
+[English README](README.md) · [复现边界](docs/REPRODUCIBILITY.md) · [论文框架](paper/README.md)
 
-For the extracted method and recorded metrics, see [Core algorithm](docs/CORE_ALGORITHM.md) and [Metric records](docs/METRICS.md).
+重点阅读：[核心算法](docs/CORE_ALGORITHM.md)和[已有指标](docs/METRICS.md)。
 
-Generative entity, relation, and multimodal attribute extraction for tourism knowledge graph construction. This repository contains the system reported by the author as receiving a **third prize at CCKS 2026**. The official award reference will be added when available.
+CCKS 2026 文旅知识图谱构建系统，包含生成式实体与关系抽取，以及多模态属性抽取。作者报告本系统获比赛三等奖；官方获奖出处待补。
 
-The system combines four serialization views of joint entity/relation extraction, a separate relation-description expert, and type-specific multimodal LoRA adapters. It uses a bundled LLaMA-Factory runtime, with standalone vLLM inference for Task1.
+## 方法
 
-The bundled runtime is scoped to SFT training and HF generation/prediction. Supported CLI commands are `train`, `env`, `version` and `help`. Unused upstream serving/UI, v1 and non-SFT training backends have been removed. Project data, documents and media remain intact; see the [cleanup record](docs/UPSTREAM_CLEANUP.md).
+- Task1：四种序列化视角的实体与关系联合生成，包括标准 JSON、三元组数组、按主语分组、按宾语分组。
+- 关系专家：Qwen3-32B LoRA 对候选实体对判断关系并生成描述。
+- 融合：四视角各 7 次采样、关系专家 5 次采样，投票并施加实体端点约束；历史最终版本还补充短关系描述。
+- Task2：先训练多模态 base LoRA，再训练建筑景点、文物、自然景观三个类型专家，每类 10 次采样并投票。
 
-## System
+27B 基座在本地配置中标注为 Qwen3.6-27B，正式复现仍需补录实际模型来源、revision 和 adapter。训练运行时基于 LLaMA-Factory，Task1 使用独立 vLLM 推理。
 
-| Component | Implementation |
-| --- | --- |
-| Task1 joint extractor | LoRA SFT; local configs identify the base as Qwen3.6-27B |
-| Serialization views | Standard JSON, triple arrays, subject groups, object groups |
-| Relation expert | Qwen3-32B LoRA; candidate entity-pair verification and description generation |
-| Task1 fusion | Four views × 7 samples; 5 expert samples; voting and endpoint constraints |
-| Task2 | Multimodal base LoRA followed by architectural_spot, artifacts and landscape experts |
-| Task2 fusion | 10 samples per type, vocabulary normalization and type-specific voting |
+当前运行时保留 SFT 训练和 HF 生成预测，CLI 支持 `train`、`env`、`version`、`help`。无关的官方默认数据、示例、API/WebUI、v1 和非 SFT 训练后端已清理；文档、素材、自定义配置和项目数据保留，详见[清理记录](docs/UPSTREAM_CLEANUP.md)。
 
-Model names reflect the supplied experiment configuration. Exact model repositories, revisions and final adapter artifacts still need to be recorded. No model weights are included.
+## 结果与限制
 
-## Results and release status
+原项目 README 记录 B 榜综合分 **0.4946**、A 榜历史综合分 **0.4861**，官方成绩来源待补。综合分包含实体、关系和多模态属性，**不能作为 NER F1 引用**。
 
-| Record | Value | Evidence |
-| --- | --- | --- |
-| B leaderboard composite score | 0.4946 | Recorded in the original project README; official record pending |
-| A leaderboard historical composite score | 0.4861 | Historical README record; a different test split |
-| Training data | 200 records: 100 Task1 + 100 Task2 | Counted from local data |
-| B test submission | 402 records: 200 Task1 + 202 Task2 | Local package/schema check passed |
+本地训练数据共 200 条，B 榜提交共 402 条。提交包结构检查通过，已保存的 Task1/Task2 结果重新合并后与最终提交一致。训练集回测不能作为独立验证结果；当前 Task2 后处理不能逐字重建历史最终文件。
 
-The composite score is **not NER F1**. The documented weighting is `Task1 = 0.6 * entity_F1 + 0.4 * relation_F1`, then `overall = 0.6 * Task1 + 0.4 * Task2`; the final manuscript must cite the official task definition.
+此仓库发布代码、配置和论文框架。原始竞赛数据、派生训练数据、图片、模型权重和历史预测缓存保留在本地。发布检查不包含重新训练或完整 GPU 推理。
 
-This is a **source-code release**. Competition data, generated SFT datasets, images, historical predictions and adapters remain outside Git. Full GPU retraining has not been verified for this release. Training-set backtests are diagnostic results, not held-out evaluation. Historical Task2 postprocessing cannot currently reproduce the saved competition output exactly; see [the reproduction boundaries](docs/REPRODUCIBILITY.md).
+## 使用顺序
 
-## Setup
+1. 按[英文 README](README.md#setup)建立独立训练环境和 vLLM 环境，完整训练需 Linux CUDA。
+2. 通过主办方获取 `train.jsonl`、`test_b.jsonl`、Task2 词表和媒体，按[数据说明](tianchi/travel/data/README.md)放置。
+3. 复制 `.env.example` 为 `.env` 并修改模型路径；环境激活路径可留空，脚本沿用当前环境。
+4. 执行 `source .env` 后，按英文 README 的命令依次训练、推理和合并。历史缓存重建需要额外文件，不能直接用于纯代码克隆。
+5. 运行 `python3 scripts/check_release.py` 和 `python3 -m unittest discover -s tests -p test_release.py` 做无需 GPU 的检查。
 
-Run training and inference on Linux with CUDA. The historical setup used NVIDIA A800 80 GB GPUs; scripts select one GPU by default. Use separate training and vLLM environments because the supplied dependency files pin different Torch/Transformers versions.
+## 论文
+
+`paper/main.tex` 使用 ACL 官方 `preprint` 样式，正文按引言、相关工作、任务与数据、方法、实验、分析、局限和结论组织，附录预留 prompt 与超参数位置。
 
 ```bash
-uv venv --python 3.11 .venv-train
-source .venv-train/bin/activate
-uv pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 \
-  --index-url https://download.pytorch.org/whl/cu128
-uv pip install packaging ninja
-uv pip install -r tianchi/travel/requirements_train.txt --no-build-isolation
-uv pip install -e . --no-deps
-deactivate
-
-uv venv --python 3.12 .venv-infer
-source .venv-infer/bin/activate
-uv pip install -r tianchi/travel/requirements_infer.txt
-deactivate
-```
-
-These are the supplied experiment pins, not a freshly validated GPU installation. The supplied vLLM wheel targets Linux x86_64. FlashAttention requires a compatible CUDA compiler/toolchain. Record the resolved environment and actual model revisions.
-
-Copy `.env.example` to `.env`, edit model paths and optional environment activation paths, then run `source .env`. Training scripts require explicit model paths and no longer default to the author's filesystem.
-
-## Prepare inputs
-
-Obtain inputs through the competition organizers and place them locally:
-
-```text
-tianchi/travel/train.jsonl
-tianchi/travel/test_b.jsonl
-tianchi/travel/data/task2_label_vocab.json
-tianchi/travel/data/media_cache/
-```
-
-Supply the original label vocabulary locally. Generate training-only feature groups with:
-
-```bash
-python tianchi/travel/src/build_task2_feature_groups.py
-```
-
-See [data instructions](tianchi/travel/data/README.md). No raw dataset download URL is supplied by this repository.
-
-## Train and predict
-
-From the repository root, after configuring `.env` and preparing inputs:
-
-```bash
-source .env
-source .venv-train/bin/activate
-DOWNLOAD_MEDIA=0 bash tianchi/travel/test_b/run_train_all_full_lora.sh
-deactivate
-
-source .venv-infer/bin/activate
-STAGE1_SAMPLES=7 REL_SAMPLES=5 REL_TEMPERATURE=0.3 \
-  RELATION_VOTE_THRESHOLD=2 RESTRICT_DECODE=1 \
-  bash tianchi/travel/test_b/run_one_click_task1_mve_beam.sh
-deactivate
-
-source .venv-train/bin/activate
-DOWNLOAD_MEDIA=0 bash tianchi/travel/test_b/run_infer_task2_full_lora.sh
-```
-
-`RESTRICT_DECODE=1` requests structural guidance. The supplied inference code warns and falls back to unconstrained generation if the installed vLLM lacks its guided-decoding API; record that behavior in experiments.
-
-Fresh outputs and historical competition submissions are different artifacts. Use [the pipeline instructions](tianchi/travel/test_b/README.md) to merge fresh predictions. The historical cached-rebuild command additionally requires the private prediction cache and saved Task2 final output.
-
-## Source checks and paper
-
-```bash
-python3 scripts/check_release.py
-python3 -m unittest discover -s tests -p test_release.py
 cd paper
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The English manuscript scaffold uses the official ACL style in `preprint` mode. Author details, official result citations and missing experiments are marked; it is not an arXiv submission-ready paper.
+补齐作者单位、官方成绩出处、独立验证和消融实验后再准备 arXiv 投稿。模板依赖见 [paper/README.md](paper/README.md)。
 
-## Layout and attribution
-
-```text
-src/llamafactory/        Bundled upstream training runtime
-scripts/vllm_infer.py    Entry for the task's multi-sample inference
-tianchi/travel/src/      Shared schemas, evaluation and postprocessing
-tianchi/travel/test_b/   Active scripts and configuration templates
-docs/                   Reproduction boundaries and experiment plan
-paper/                  ACL preprint sources and checked scaffold PDF
-```
-
-Source code is distributed under [Apache-2.0](LICENSE), with attribution in [NOTICE](NOTICE). ACL files retain their original terms. This repository is derived from [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory); framework code is not claimed as a new contribution. Dataset and model licenses are separate. See [CITATION.cff](CITATION.cff) for software citation metadata; no paper identifier is assigned yet.
+代码采用 Apache-2.0，保留 LLaMA-Factory 上游版权；ACL 样式沿用原始条款。数据和基座模型许可单独适用，详见 [NOTICE](NOTICE)。
