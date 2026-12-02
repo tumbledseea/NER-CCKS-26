@@ -13,7 +13,7 @@ env/
 !.env.example
 .ipynb_checkpoints/
 .pytest_cache/
-papers
+paper
 # Competition data, derived datasets, media and predictions stay local.
 /data/
 /tianchi/travel/*.jsonl
