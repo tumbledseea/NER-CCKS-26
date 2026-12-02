@@ -1,0 +1,1 @@
+"""Travel competition baseline utilities."""

@@ -1,0 +1,42 @@
+\section{Task and Data}
+\label{sec:task}
+\paragraph{Text extraction.}
+Given a Chinese passage $x$, Task1 predicts an entity-name set $E$ and a
+relation set $R=\{(s,d,o)\}$, where $s$ and $o$ are entity names and $d$ is
+a textual relation description. We model a document-local graph
+$G_x=(E,R)$. Names are normalized for comparison, but this operation does
+not establish identity across documents or link names to an external
+knowledge base. The targets do not contain BIO tags or mention offsets;
+entity-set F1 should therefore not be reported as conventional span-level NER.
+
+\paragraph{Visual attributes.}
+For an image $I$ and a supplied type $z$, Task2 predicts an attribute
+structure $A$. The types are architectural spots, artifacts and landscapes.
+Each type activates a different set of fields, including categorical
+name/subtype pairs and lists of visual features. Our released SFT path uses
+cached images; it does not establish a separate video-processing result.
+
+
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Split & Task1 & Task2 & Total \\
+\midrule
+Training & 100 & 100 & 200 \\
+B test & 200 & 202 & 402 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Evaluation.}
+The documented aggregation is
+\begin{align}
+S_1 &= 0.6 F_{\mathrm{entity}} + 0.4 F_{\mathrm{relation}},\\
+S &= 0.6 S_1 + 0.4 F_{\mathrm{attribute}}.
+\end{align}
+Relations require the relevant endpoint and description strings to match
+under the evaluator's normalization. Final official metric details and
+leaderboard references remain to be attached. Training documents are the
+statistical units: their augmented instruction examples are not independent
+observations, and must remain together in any future validation split.

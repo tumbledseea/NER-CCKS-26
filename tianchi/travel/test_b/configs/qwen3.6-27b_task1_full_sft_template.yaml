@@ -1,0 +1,48 @@
+### model
+model_name_or_path: __MODEL__
+trust_remote_code: true
+flash_attn: fa2
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: __LORA_RANK__
+lora_alpha: __LORA_ALPHA__
+lora_dropout: __LORA_DROPOUT__
+lora_target: all
+
+### dataset
+dataset_dir: __DATASET_DIR__
+dataset: travel_task1_v6_entity_sft_train
+template: qwen3_5_nothink
+cutoff_len: 2048
+max_samples: 100000
+preprocessing_num_workers: 16
+dataloader_num_workers: 4
+train_on_prompt: false
+enable_thinking: false
+
+### output
+output_dir: __OUTPUT_DIR__
+logging_steps: 20
+save_steps: __SAVE_STEPS__
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: __GRAD_ACCUMULATION_STEPS__
+learning_rate: __LEARNING_RATE__
+num_train_epochs: __NUM_TRAIN_EPOCHS__
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+gradient_checkpointing: true
+ddp_timeout: 180000000
+
+### eval
+val_size: 0
+eval_strategy: "no"

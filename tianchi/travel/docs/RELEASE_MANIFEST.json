@@ -1,0 +1,561 @@
+{
+  "release": "NER-CCKS-26 source scaffold",
+  "date": "2026-12-02",
+  "repository": "https://github.com/tumbledseea/NER-CCKS-26",
+  "acl_style_revision": "d5adc823ff0f80f98c80405ca0ab66c68e684409",
+  "verification": {
+    "python_syntax_files": 108,
+    "shell_syntax_files": 13,
+    "synthetic_tests": 6,
+    "paper_pdf_pages": 11,
+    "gpu_retraining": false,
+    "clean_source_python_syntax_files": 108,
+    "paper_references": 12,
+    "paper_related_work_subsections": 5,
+    "paper_method_subsections": 10,
+    "relative_imports_checked": true
+  },
+  "excluded": [
+    "competition records",
+    "derived training data",
+    "media",
+    "prediction caches",
+    "model and adapter weights"
+  ],
+  "historical_local_artifacts": {
+    "tianchi/travel/train.jsonl": {
+      "sha256": "f29be2b5fab1a657d2a6753bc4355349231f36cd3c2f8a47706f9d0e8c3daaf6",
+      "records": 200
+    },
+    "tianchi/travel/test_b.jsonl": {
+      "sha256": "e26cc79d99a508bf5b03e3feff17688dc9b0e342f069f637300c17bbcbba19c3",
+      "records": 402
+    },
+    "tianchi/travel/submit.jsonl": {
+      "sha256": "7795eefd0e2e560f6e1044eaad14a55350d95b471ae19825318d9b8c631364f5",
+      "records": 402
+    }
+  },
+  "files": {
+    ".env.example": {
+      "sha256": "368a06f17d87b806d95c6a98fbf096768b82da80a0b687abe0e278f1b5b7e36f"
+    },
+    ".gitattributes": {
+      "sha256": "48116de636e173ef050ed8e2c2a02fb49cd8626c05495eb037aa76a1534771e2"
+    },
+    ".github/workflows/source-checks.yml": {
+      "sha256": "845288d86ea194b2afef8a10802cb1d41d5b8195fc26f1ec11d82d5904d048a9"
+    },
+    ".gitignore": {
+      "sha256": "59e5e50dcac4add08da5a3ce2d2596d9cf302b75a6ba0f26b66382ce9b5cbea0"
+    },
+    "CITATION.cff": {
+      "sha256": "78870c18c3672d48c01c5d5d1ffadc4b5d0fcf5aceaf9dc7b517151c67cd5ccb"
+    },
+    "LICENSE": {
+      "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    "NOTICE": {
+      "sha256": "2d6b2fc2becb916b50a0264c49fea29c208cbcea82afbf40dfe3d0f1244ebbfb"
+    },
+    "README.md": {
+      "sha256": "9ee86a8540cd0b12594ca530dfb428c3ba06356fd912209fb7a03e369e17866b"
+    },
+    "README_zh.md": {
+      "sha256": "58d64c4ff56598cf5558ee60b7ff2a7b6eff084990130cda24662ef3fdbeacaf"
+    },
+    "docs/CCKS26_RELEASE_AND_PAPER_PLAN.md": {
+      "sha256": "f7a8d1e72af5ad7c2433d62f2a2301e0113bcf9c0955915629da23a07ddaba2e"
+    },
+    "docs/CORE_ALGORITHM.md": {
+      "sha256": "bf247b9a81bd7679fb1448664ec3903356915c4771f108fe05b597d7f952feee"
+    },
+    "docs/METRICS.md": {
+      "sha256": "8e87c728cfe2342619888f47239aae6a2787b18e426f22e8cc900b389dba49c9"
+    },
+    "docs/REPRODUCIBILITY.md": {
+      "sha256": "f316f6dfc73367c742debbf943f3efcced9a7db047b99d491cf123d29ef72e1e"
+    },
+    "docs/UPSTREAM_CLEANUP.json": {
+      "sha256": "8d12f0e01bdbb8572bb24680313f43a0dd25f32a72551521f6fcb522c841246b"
+    },
+    "docs/UPSTREAM_CLEANUP.md": {
+      "sha256": "2a9bc0915144a9a25075b5208a12710801f0bcf9a5890d61a92fc61294efb88f"
+    },
+    "paper/README.md": {
+      "sha256": "7c8693f433003c2dbf39ccfade1fecbc2d568809cd2a606833e4eb71893cf672"
+    },
+    "paper/acl.sty": {
+      "sha256": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de"
+    },
+    "paper/acl_natbib.bst": {
+      "sha256": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e"
+    },
+    "paper/figures/background.tex": {
+      "sha256": "115a06607d1845bc4fc65c8172e6e5d6a2ef657a2a9967ce0a0147a07bdd3ed1"
+    },
+    "paper/figures/framework.tex": {
+      "sha256": "507ffbf0bcd6d9a2ecd2af6130b61fc57ed4a99730c812e09058c72ce56dd9cd"
+    },
+    "paper/main.bbl": {
+      "sha256": "a0c340574ea220cf2d688a649fb1f1e75cd8fc8f17b4251fc7bd396b2a44843c"
+    },
+    "paper/main.pdf": {
+      "sha256": "defa4b68f502cbf61bfb48a196edc3e44dfc66f8a852d1ed7c7191023e324542"
+    },
+    "paper/main.tex": {
+      "sha256": "dd8ee9dcfd2f99dd6e1329400cfd3dad9d17fc51eb95eec3feafb3b0af7f3973"
+    },
+    "paper/references.bib": {
+      "sha256": "56f1a69348d60b2f176c61e3e342e656e3b67871f0070db35a0cb0530a23636c"
+    },
+    "paper/sections/analysis.tex": {
+      "sha256": "c857b792d3a2e8f4faa9b6ce0d37ca68bb5510066f534d7a5d4fe2440feb5eaa"
+    },
+    "paper/sections/appendix.tex": {
+      "sha256": "a7103f542449285f75763d976dfd9ca56c8b3d5c3a382ad7ecf49d426787ab4d"
+    },
+    "paper/sections/conclusion.tex": {
+      "sha256": "ea7bcc0dab04c65c95373336dedbffd04220dd02d1996d7ce37fba254e64cf0e"
+    },
+    "paper/sections/experiments.tex": {
+      "sha256": "da203c0bfe49a14e3bf521868e1c1718e4812eef966612aca2e8f75db408ce1a"
+    },
+    "paper/sections/introduction.tex": {
+      "sha256": "d56958ad2a2ae2492ba6a20c9635620b3e8149d7d06ea2ad51ffdb5a73e83dab"
+    },
+    "paper/sections/limitations.tex": {
+      "sha256": "07f43d7d72eadbf958f9141cec96453992e706846947fa63694c7ad8f28f593a"
+    },
+    "paper/sections/method.tex": {
+      "sha256": "f8219ca7a60df0a80400753b428c5487b8d9392631272edaab34ecb03f1daf64"
+    },
+    "paper/sections/related_work.tex": {
+      "sha256": "a648069bb4ed9ad8b82c790ad6a110498798d7b5ec81f2d59f7f6ebb8273e5bd"
+    },
+    "paper/sections/task_data.tex": {
+      "sha256": "f077b9541e1d7faa5f3be15f7a75f7cccde5a345e9df9dee9bd9a43cd7596690"
+    },
+    "pyproject.toml": {
+      "sha256": "f8cff0fd5b1534b8852a944fb6a9b27b26d28705fc79f79ac57ec985aa223ded"
+    },
+    "scripts/check_release.py": {
+      "sha256": "05ace6816db2c0f4eeb02eea27dc6f74816f253a63ca0e9458dcad0d25776c6e"
+    },
+    "scripts/vllm_infer.py": {
+      "sha256": "7c8d9962f6fce8705a85af0b58d8e41a5bec13bce8bfe1d13c331efe0da92e60"
+    },
+    "src/llamafactory/__init__.py": {
+      "sha256": "ac3cedbab920eb4ff39a0aa78ebc614a55d7afac85278396ebbc124f857b3ea6"
+    },
+    "src/llamafactory/cli.py": {
+      "sha256": "f0fa8e0607ca7e2c042df56ff58af3163395066aeecf0588b1d8b25c2597cd72"
+    },
+    "src/llamafactory/data/__init__.py": {
+      "sha256": "e00ca55d2a9a73063c69a334d1595480b1802ace8a1589f5e59fa40493021c3a"
+    },
+    "src/llamafactory/data/collator.py": {
+      "sha256": "8242d82a8af965677bed5abc766f9ef0b0f661abcd604c37310b4b100d10fc8a"
+    },
+    "src/llamafactory/data/converter.py": {
+      "sha256": "c596efb447fb50fc915f6aa5c4f228d5409fba83808e23015a1bcf3387a3ffbf"
+    },
+    "src/llamafactory/data/data_utils.py": {
+      "sha256": "4e25c8d0f44aef2dcfd454312b9b98ba98bfb0db99415b495c67f6883c1ac89f"
+    },
+    "src/llamafactory/data/formatter.py": {
+      "sha256": "345728a904b0a0168003cd44424d068fcddf7ea0d3c2ec07718f68b19e879d77"
+    },
+    "src/llamafactory/data/loader.py": {
+      "sha256": "5dbe9da51d5af0d5d22e0ca078bb360623551826051fc06427cf137112caae5c"
+    },
+    "src/llamafactory/data/mm_plugin.py": {
+      "sha256": "9a7db6d36ac355b0cf4f8dca79408fa7c06c4b10f273405815b28079b53837dc"
+    },
+    "src/llamafactory/data/parser.py": {
+      "sha256": "0770aa3771fbbea8629d351bdab6bf8126fcff7b68ca7d79e89a39484aa41bb8"
+    },
+    "src/llamafactory/data/processor/__init__.py": {
+      "sha256": "0b865f253b69c97ae7398f0f8db620f195a03772019fd080a9f63bc04f86c00d"
+    },
+    "src/llamafactory/data/processor/processor_utils.py": {
+      "sha256": "5452edcf5e9ea67bfec3369537d478d65d17adc3c925aa95fda7a12453038204"
+    },
+    "src/llamafactory/data/processor/supervised.py": {
+      "sha256": "f1b4b8db32179f7471e7c0bf45806533f8cabe8ade98d3a6b427d80a94b959cf"
+    },
+    "src/llamafactory/data/processor/unsupervised.py": {
+      "sha256": "6309fcf8f2edc9f8b938baef0f1c1f2ed025cd10710cc3ed62e761c37a48ea39"
+    },
+    "src/llamafactory/data/template.py": {
+      "sha256": "5671bc169c138d725351694ad6b975ce11b727e7fe63ba2b8c60c181903d3235"
+    },
+    "src/llamafactory/data/tool_utils.py": {
+      "sha256": "b8bfc6ac740dec295d51c8f3abec9a925750f9348231f16f94dd40dd12696196"
+    },
+    "src/llamafactory/extras/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/llamafactory/extras/constants.py": {
+      "sha256": "5f52b7f390e3c342b48e5f41bdc2c99e24a762152c9f8e5674b7868a10629d6b"
+    },
+    "src/llamafactory/extras/env.py": {
+      "sha256": "e821393a6a5aeafdda64431eaf781311ec6eb2d5f6b78387307339c5e4f070a5"
+    },
+    "src/llamafactory/extras/logging.py": {
+      "sha256": "c3ad0c9a97f2082d0cb95d2da0e761f3826c2a267238808a2865ce9433968cfe"
+    },
+    "src/llamafactory/extras/misc.py": {
+      "sha256": "bbf64fbbfbd0a67c369aeb6c978dda6791e7b409b5441d87ed327b0d1fcc89fb"
+    },
+    "src/llamafactory/extras/packages.py": {
+      "sha256": "38dfa8896def911b73405cc6170515bce8da4c9c67e3983213ff6dec62dabf65"
+    },
+    "src/llamafactory/extras/ploting.py": {
+      "sha256": "19a266908828daa94d859b037338aceaffd19aaeee1f081bff1063b67201cd6f"
+    },
+    "src/llamafactory/hparams/__init__.py": {
+      "sha256": "8c5e30e33011fdf4b3d7191e1f97c06c58f59e1ab93e6d5cfd9b176663854989"
+    },
+    "src/llamafactory/hparams/data_args.py": {
+      "sha256": "575b3e4b420acf80a922cedafc2a1fae89641cd2a179be980e56f86aa2ec7ef6"
+    },
+    "src/llamafactory/hparams/finetuning_args.py": {
+      "sha256": "8bc2322ead3f8752b7722c9125d60047be5428687654de50fb71f1fffc85d50d"
+    },
+    "src/llamafactory/hparams/generating_args.py": {
+      "sha256": "23b8453d233580a4a10765ae0ac5e0c15652a57b5d0e3612ad0473630a6445b4"
+    },
+    "src/llamafactory/hparams/model_args.py": {
+      "sha256": "fd04cec23f68489a4e449d1a1f48c266ea63c6119c67929432867b6665295d2f"
+    },
+    "src/llamafactory/hparams/parser.py": {
+      "sha256": "e744d2cecc00efcc14a0c30ea6b714930f9f04961434f08ab3af96d366b146fd"
+    },
+    "src/llamafactory/hparams/training_args.py": {
+      "sha256": "38c4c2c721b2be8a1b97e9f02c9653a6685561f488438041be7184f585de0f22"
+    },
+    "src/llamafactory/launcher.py": {
+      "sha256": "3f6b7b4adb5876926f74dd503aa43fdfd706581dbed74df025335dae5b605d41"
+    },
+    "src/llamafactory/model/__init__.py": {
+      "sha256": "ecc13a66e380265e515c6bffbbd142061aed779905c00c5638233919d96379a4"
+    },
+    "src/llamafactory/model/adapter.py": {
+      "sha256": "98a0abfbad9155d4ab18307fa6a7be7dfd64e47758aacbb75422e90ddc3d682f"
+    },
+    "src/llamafactory/model/loader.py": {
+      "sha256": "fc5ec0f2870589e9fc1be4ef8168cc4a51697e54e386cdac305aecbe806c67a4"
+    },
+    "src/llamafactory/model/model_utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/llamafactory/model/model_utils/attention.py": {
+      "sha256": "f09d0bcbe9242d4e6b0cc4d81b3019ccb0c80450c3117c48edf41169da64317a"
+    },
+    "src/llamafactory/model/model_utils/checkpointing.py": {
+      "sha256": "426db3ed211049629deaaeb6583429b917992bc3a52fc1ec2d98f15ef0f8988e"
+    },
+    "src/llamafactory/model/model_utils/embedding.py": {
+      "sha256": "03d55b82f94879dec7dbb15433c2b71b2d3ecc96abce3bd82996fb05b2c10fa3"
+    },
+    "src/llamafactory/model/model_utils/kv_cache.py": {
+      "sha256": "a162a35c87762bf91f9ada0714d4da24e83abc2929fe82f3946a6c9beebbe894"
+    },
+    "src/llamafactory/model/model_utils/liger_kernel.py": {
+      "sha256": "964becaa8c09883eac69cc08d3a0379eb1b814d09b3b6d71aec4f2e85bb6e716"
+    },
+    "src/llamafactory/model/model_utils/longlora.py": {
+      "sha256": "a38ad775c223a4eabcf4f8840d72b854b1f00841ab09bd11478da2c540e1e393"
+    },
+    "src/llamafactory/model/model_utils/misc.py": {
+      "sha256": "ea42f46b3b39a53be80b258e48feeab3346bb71459adf406dfcd5e60645c4a13"
+    },
+    "src/llamafactory/model/model_utils/mod.py": {
+      "sha256": "675e96990dd09995a7540f60f12a3a51cb3b57c7f97cdf9a05902d9c2f5aca36"
+    },
+    "src/llamafactory/model/model_utils/moe.py": {
+      "sha256": "1e64146378e2db165ff82bd15584403c298e24999b5d36628db35653ea7c4afe"
+    },
+    "src/llamafactory/model/model_utils/quantization.py": {
+      "sha256": "873393d49f5b4495b0db2afab879905b61ff3afe50c2ca600a1202522488f4de"
+    },
+    "src/llamafactory/model/model_utils/rope.py": {
+      "sha256": "1a63e7b1a16f1f8a9eaeae8c26763b1ee036a88c676fd0ff68a9c8a168aab5ae"
+    },
+    "src/llamafactory/model/model_utils/unsloth.py": {
+      "sha256": "40d3498feeb9d27a4ebe9ecb01b7a6a33feace62dd5cce27b850277af087bac8"
+    },
+    "src/llamafactory/model/model_utils/valuehead.py": {
+      "sha256": "151023380cb75e1d7fb120de1cea2af6b2fc6159d84be85dacdd872055087412"
+    },
+    "src/llamafactory/model/model_utils/visual.py": {
+      "sha256": "7b76f675f1165f7ab215cc8e31fe6b75027fa5826ad2356af58921570e60b83d"
+    },
+    "src/llamafactory/model/patcher.py": {
+      "sha256": "d3bb02b09850f23ec3087867443fafe15c3a907ad04dd989ce2dafce800d55c6"
+    },
+    "src/llamafactory/third_party/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/llamafactory/third_party/muon/__init__.py": {
+      "sha256": "d3d8af7d3e2a9eceafc91afc6ad367485c96c636eb8f27c86c6dcdf88bc727ad"
+    },
+    "src/llamafactory/third_party/muon/muon.py": {
+      "sha256": "dc30cd84142fe2f80d0d4728648e9270550907bd6f4bfd7b1becffd0215910ea"
+    },
+    "src/llamafactory/train/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/llamafactory/train/callbacks.py": {
+      "sha256": "5196dbbd851ea4dbb5469e07efd638578af1d9c3ca5a57dac2ae77832385adbd"
+    },
+    "src/llamafactory/train/fp8_utils.py": {
+      "sha256": "01e019057b2cacd633ea11a8411742634b6bace27da32adbdc05ab26e2eddea1"
+    },
+    "src/llamafactory/train/sft/__init__.py": {
+      "sha256": "27f7d9876d56309efd2bff46b8c10bbc034f37f8b1d9ddd2f1cd6b4a25cd88e5"
+    },
+    "src/llamafactory/train/sft/metric.py": {
+      "sha256": "ed8807eaca1637edb2144b1e190a1cb84e5644400e21a16745477b49a132cab6"
+    },
+    "src/llamafactory/train/sft/trainer.py": {
+      "sha256": "4016aa09576891d53f2f3ee8f0cd21cd0f5c80c8ee1f45ab964a00750253d7c9"
+    },
+    "src/llamafactory/train/sft/workflow.py": {
+      "sha256": "aaa1f92b66c4985fe1c1d47a6c28831a1cd0b107d77e3819c2ea174e37a1384b"
+    },
+    "src/llamafactory/train/trainer_utils.py": {
+      "sha256": "ff726b2be4a7c24e4c09eb22b0336481dea3a35631076e35bb63a571bf3c9111"
+    },
+    "src/llamafactory/train/tuner.py": {
+      "sha256": "bf12a441cef56a169510159c962e256c19def158210b33e2e8b7e321d04047b7"
+    },
+    "tests/test_release.py": {
+      "sha256": "59e8e023ef5f5442a6c4f2cafe7c38d42986f99f99f9964b5865b398b30b4489"
+    },
+    "tianchi/travel/README.md": {
+      "sha256": "f63fa3519435aef0956372ce85dcac11048c14029ed2bec179cda8d39ebb5876"
+    },
+    "tianchi/travel/data/README.md": {
+      "sha256": "13b7d2966244979765d7ae4312793da338e7f0126589f0bd2dc9cb4348ce8127"
+    },
+    "tianchi/travel/requirements_infer.txt": {
+      "sha256": "22a250d7bff6fa0f4fc4340f06186de2c30daec05108168d2a4025fa120372f5"
+    },
+    "tianchi/travel/requirements_train.txt": {
+      "sha256": "282280fb309b5fbfe421f53ff2af5bc6a37b0dc3924855322257e2e362c553fb"
+    },
+    "tianchi/travel/src/__init__.py": {
+      "sha256": "5063fb970c43e354bf71f744f2363549b09bb36aabdc77bca7dcb126b4c36060"
+    },
+    "tianchi/travel/src/build_task1_v3_data.py": {
+      "sha256": "72ed19a4a7f55edf212563063d40276f96cb9e60322cb0c2fb8df0c3af68e91f"
+    },
+    "tianchi/travel/src/build_task1_v3_test_predict.py": {
+      "sha256": "218aacb3703266cf6401cc298640af2f174913e49ee35c127629c312da831b1a"
+    },
+    "tianchi/travel/src/build_task2_dev.py": {
+      "sha256": "b1cfaaffa6dd823ed10ad337fe5bb490332750bca00095bb3b3eb78109f86bd2"
+    },
+    "tianchi/travel/src/build_task2_feature_groups.py": {
+      "sha256": "68b1e1bb437ea916d4e90a05dd3f3b98ab5d6117c805816104e007072adaf695"
+    },
+    "tianchi/travel/src/build_task2_predict_data.py": {
+      "sha256": "01216949859a9e4ad9369590516d336d3de6ceec86ff4518cfb587db11bbe184"
+    },
+    "tianchi/travel/src/build_task2_sft_data.py": {
+      "sha256": "a351205cd375c301348f6346f4a6a11aff7e76e3a61ff3d32963e27ec4be60e0"
+    },
+    "tianchi/travel/src/check_submission_package.py": {
+      "sha256": "2f4dc5a118d87c8be82a172b8cb2c48f1dadc96bf3c226fd5a8d3dd5933c5497"
+    },
+    "tianchi/travel/src/convert_submit_jsonl_to_csv.py": {
+      "sha256": "2f4ba6e50e7eb945aa7262a132af67b276480570a032daf96e657b412ecee92d"
+    },
+    "tianchi/travel/src/download_media_cache.py": {
+      "sha256": "6fe4f3bccaf6801d9f4699e670551d6b9822a9d16eff4037e3b8fdfdf207ba20"
+    },
+    "tianchi/travel/src/eval_task1_f1.py": {
+      "sha256": "5fbc2a05c66365be2c238b8de453a104220cd24177cbdbbf5868bc80d88f349b"
+    },
+    "tianchi/travel/src/eval_task1_v3_predict.py": {
+      "sha256": "b2b0ca6ec7405efb7b5e07d116b1138e1e753f1df6516cac6e3476324845548d"
+    },
+    "tianchi/travel/src/eval_task2_f1.py": {
+      "sha256": "e943f604db5ec3efe7f295aefbb80f77e8feed2cc2815a7c9a0acc3efc4dfaa4"
+    },
+    "tianchi/travel/src/filter_joint_rows.py": {
+      "sha256": "d33d933488c4dff8587e5be8182e8212340b74682933eb44cdb6828fb0b7da0b"
+    },
+    "tianchi/travel/src/io_utils.py": {
+      "sha256": "ab1cd067f388542469f6eb7fac90f0a0183abfd8838b64ded1c209d7c30c9f7c"
+    },
+    "tianchi/travel/src/list_empty_task2.py": {
+      "sha256": "0faf01bef24df0fd7f45da8a2b710fe7cb2aadeb5aa8ccfb5b8178570b317db4"
+    },
+    "tianchi/travel/src/merge_submissions.py": {
+      "sha256": "2fea7109058a3ee040fedf2f24460202a430b9641a67de141e9fc99f2ccc86ce"
+    },
+    "tianchi/travel/src/normalize_descriptions.py": {
+      "sha256": "79eb74d1a3de069356554ae983eefeee4bb5a5d8cfda9d36a2dddac59a2f023b"
+    },
+    "tianchi/travel/src/predict_to_submission.py": {
+      "sha256": "8b6b66df3f36bb5b2fc1fb4056e8a1d25f7489b730171ccb88d31686b5e4fad9"
+    },
+    "tianchi/travel/src/task1_v3_reward.py": {
+      "sha256": "e5ee3e3a69fda42b431fd7d8837bff391d106d6c0e1816bc5e0ee1887fbe448a"
+    },
+    "tianchi/travel/src/task1_v3_utils.py": {
+      "sha256": "3f22832ade0cce069515b07eb691da7b04b249ad5470a6126488acbf2fb11245"
+    },
+    "tianchi/travel/src/task2_postprocess.py": {
+      "sha256": "abf8573e80ce09ebd6578459486cf05add6834b71d860343fcba3acdbdafb46b"
+    },
+    "tianchi/travel/src/task2_predict_to_submission.py": {
+      "sha256": "dbd6038054fae675cb59cda360ac157f3565c9b4fa4f84335eaf8bbff63a0de5"
+    },
+    "tianchi/travel/src/task2_schema.py": {
+      "sha256": "cad925ea80aa7237d3267a1cbfbd2e4ac219c50528de57fc59487842fe85582d"
+    },
+    "tianchi/travel/src/task2_sft_common.py": {
+      "sha256": "45a55ba533729522d275fd9a74a1597d297b5de482f7a85bb2ff68a4494e5ec5"
+    },
+    "tianchi/travel/src/task2_vote_submission.py": {
+      "sha256": "4adc29c1c04ad766ff9ae27ac69fc59020b670f65ef5bbbdb8dd18f132bc4722"
+    },
+    "tianchi/travel/src/train_task1_v3_grpo.py": {
+      "sha256": "63b018a4b30e36b1ede68d52c28c111298b71d1ed249e6c082f8a0269546e815"
+    },
+    "tianchi/travel/test_b/README.md": {
+      "sha256": "be2a778c30d80827248ffc968c1e61c7f2d8e6145d4278083e3f0dc0fbf0ee88"
+    },
+    "tianchi/travel/test_b/configs/qwen3-32b_relation_desc_sft_template.yaml": {
+      "sha256": "f68792e4e5caa981158850dd1a458a2d9385f282e0aabd12c26aac1770181534"
+    },
+    "tianchi/travel/test_b/configs/qwen3.6-27b_task1_full_sft_template.yaml": {
+      "sha256": "500b8caf427d9fe2d49306ac0206a4698a61f2ae316ce5feb4940952f64f5d6e"
+    },
+    "tianchi/travel/test_b/configs/qwen3.6-27b_task2_base_full_sft_template.yaml": {
+      "sha256": "379908444a9dd7221372dc1c871c45332f02ff3692684fbeaa7bc24f441aed02"
+    },
+    "tianchi/travel/test_b/configs/qwen3.6-27b_task2_type_predict_template.yaml": {
+      "sha256": "66295772bcfd33e5b01e784a1724ab57258ffac661d0c73a8010fc6a3f5f5a58"
+    },
+    "tianchi/travel/test_b/configs/qwen3.6-27b_task2_type_sft_template.yaml": {
+      "sha256": "f6289de8f6d97490ce0dffb6bdcae7f7709f3635fa673b9e20fba66e90de9c87"
+    },
+    "tianchi/travel/test_b/configs/task2_type_vote_default.json": {
+      "sha256": "516ab101ea0c3f57c8678dc92387bc71074aa5f1ce9258dca84eba1e5925e19c"
+    },
+    "tianchi/travel/test_b/configs/task2_type_vote_grid_opt.json": {
+      "sha256": "a604b1d55d783ac4c930c36eef590a8c4974d5b8d782a2e3e144e85c123c89a5"
+    },
+    "tianchi/travel/test_b/run_backtest_train.sh": {
+      "sha256": "e703f52967431f945f8869e864e622a8ef273356378f73635ad788a9b2512d1f"
+    },
+    "tianchi/travel/test_b/run_eval_task1_train_greedy_vllm.sh": {
+      "sha256": "443ba7e452c571a607e479c3935d536fb37f8f0d4e8916686fcc6dbc88eabb52"
+    },
+    "tianchi/travel/test_b/run_infer_task2_full_lora.sh": {
+      "sha256": "cf40efd16b0f151a17182cd1fe0bd1d0a8119bda3543b8814f92f08a29e186ce"
+    },
+    "tianchi/travel/test_b/run_one_click_task1_mve_beam.sh": {
+      "sha256": "725a6dfc5b50362b83332eb008b2f256a40584e563909342dc81f733a454a478"
+    },
+    "tianchi/travel/test_b/run_rebuild_submit_from_cache.sh": {
+      "sha256": "395992ad3c5030193380c65f7e774bdd5a40293fb287059807f8c83b9e357c6a"
+    },
+    "tianchi/travel/test_b/run_submit_test_b.sh": {
+      "sha256": "14604ea988490f3c3157de84de864ad34d0c4f5a024a55ce2e8bf1f56cdf9d39"
+    },
+    "tianchi/travel/test_b/run_task1_mve_beam.sh": {
+      "sha256": "9c70a8f89b4d0d8bd00ca782352af3b79fe55e422483a0ab3fff82cf5b2da2d3"
+    },
+    "tianchi/travel/test_b/run_train_all_full_lora.sh": {
+      "sha256": "5bc1f1e5d009ea51f96986fb41b107f3069b12e1af60de86939d252b70d5f010"
+    },
+    "tianchi/travel/test_b/run_train_eval_train_f1.sh": {
+      "sha256": "3cb9024840e7a503520a4d17a631af9364ea796c4eaf517c6776159cc5b047a9"
+    },
+    "tianchi/travel/test_b/run_train_task1_full_lora.sh": {
+      "sha256": "424c0709e308e423fc86e4961976426481177a797029b9324f841fb6771ee9d0"
+    },
+    "tianchi/travel/test_b/run_train_task1_relation_desc_32b.sh": {
+      "sha256": "f7b72636148b5a3686cab7c9cc0a49adf958e91703f2f66b72884cd8da0a2b4a"
+    },
+    "tianchi/travel/test_b/run_train_task2_base_lora.sh": {
+      "sha256": "86bc48fac6c524efb3327fa3c6b124c119353e897edaebf8a7e1b50085734216"
+    },
+    "tianchi/travel/test_b/run_train_task2_full_lora.sh": {
+      "sha256": "393a4a485915ce5f2d08c29eac8bd2ab0aa7eeabb950e37754ab2f16a9478afc"
+    },
+    "tianchi/travel/test_b/src/build_final_submit_from_cache.py": {
+      "sha256": "7ee0d28a10744093a6fe2894e59c5c45e0d59ad52b4f4d133e3f5f3eb8b66e43"
+    },
+    "tianchi/travel/test_b/src/build_task1_relation_candidates.py": {
+      "sha256": "854b32768e5742e2987e91077ca45b43053287e24061f37a03793f0384605f87"
+    },
+    "tianchi/travel/test_b/src/build_task1_relation_desc_sft.py": {
+      "sha256": "2e0debad560b6cfac4e3ec8342f69aabfeb1e94ec85b322c03749559c52d7f8b"
+    },
+    "tianchi/travel/test_b/src/build_task1_v6_entity_sft.py": {
+      "sha256": "c81966b3b90617d333c16b20b0ae27a916ef770e9ce5a6e36aec4b25190272ca"
+    },
+    "tianchi/travel/test_b/src/build_task1_v6_test_predict.py": {
+      "sha256": "b72c5f9b3ae6c42a277b60b1127a5acd4bb066cb57b2192186a89070e7003f3a"
+    },
+    "tianchi/travel/test_b/src/build_task2_full_sft_data.py": {
+      "sha256": "f5b10f14e4d82b44a12e811db896cba397c16bc5004c3d8c947f234dbaf1b0ab"
+    },
+    "tianchi/travel/test_b/src/build_task2_type_predict_data.py": {
+      "sha256": "3ace97b9648c28e1702e6511628f21c287d68494494da5340ef42dc90813b3eb"
+    },
+    "tianchi/travel/test_b/src/build_task2_type_sft_data.py": {
+      "sha256": "4b139144f236f8e86693609af8237fe84d1598cc8069c5078c8e7a8358b8417a"
+    },
+    "tianchi/travel/test_b/src/build_v7_task1.py": {
+      "sha256": "628457d8e51bf5e9a1c09b0da35b85f712e3754f73ebc60afd6a5929200de50f"
+    },
+    "tianchi/travel/test_b/src/merge_task2_type_predictions.py": {
+      "sha256": "b3b94022839008299288ba435984c95e3ca78d1a9590ef45e73b4d59b0f36c16"
+    },
+    "tianchi/travel/test_b/src/task1_mve_common.py": {
+      "sha256": "7a1f3eece68e3109fbb4d23d33b3bd3f507748e8491b923fe9dcd21a849548e9"
+    },
+    "tianchi/travel/test_b/src/task1_mve_final_vote.py": {
+      "sha256": "a5cbfce151a9e1fa085831b009c86eaa57ab3da5b5b77a259df0fee652442e32"
+    },
+    "tianchi/travel/test_b/src/task1_mve_merge_stage1.py": {
+      "sha256": "f409bbc383c5fb2cac585130506e0ef4b3d63319336cbb428e1a342971697743"
+    },
+    "tianchi/travel/test_b/src/task1_relation_desc_common.py": {
+      "sha256": "5c670a3f1b668fa98ab0d345e785dd5e15b77538190ff8858bf90fe1eafbf751"
+    },
+    "tianchi/travel/test_b/src/task2_vote_grid_eval.py": {
+      "sha256": "795ad369bb37e82060120b27dbd6d7c626572792da7bba1b905feb3539305df5"
+    },
+    "tianchi/travel/test_b/src/task2_vote_submission.py": {
+      "sha256": "4adc29c1c04ad766ff9ae27ac69fc59020b670f65ef5bbbdb8dd18f132bc4722"
+    },
+    "tianchi/travel/test_b/src/task2_vote_tuned_submission.py": {
+      "sha256": "504b2ac0213d0a989a018a2ea1af85ddf0b868624b5afc6c1b4e0ddb6700edf5"
+    },
+    "tianchi/travel/vllm_infer.py": {
+      "sha256": "6aff2051027357df100185ece6c90332c76d8ba05847d1f1e13bcdbc2ef4a8fd"
+    }
+  },
+  "publication": "Local Git repository initialized; origin configured; changes staged; user will commit and push.",
+  "cleanup": {
+    "original_bytes": 10102814,
+    "preserved_personal_configs": 6,
+    "preserved_personal_dataset_registrations": 15,
+    "report": "docs/UPSTREAM_CLEANUP.md",
+    "recovery_archive_local_only": ".git/upstream-cleanup-backup-20261202.zip",
+    "round1_removed_files": 324,
+    "round2_removed_files": 14,
+    "total_removed_files": 338,
+    "round2_recovery_archive_local_only": ".git/upstream-cleanup-round2-20261202.zip"
+  },
+  "runtime": "SFT training and HF generation/prediction; standard torchrun retained; serving/UI/v1 and non-SFT backends removed."
+}

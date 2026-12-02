@@ -1,0 +1,17 @@
+NER-CCKS-26
+https://github.com/tumbledseea/NER-CCKS-26
+
+This project includes code derived from LLaMA-Factory:
+https://github.com/hiyouga/LLaMA-Factory
+Copyright the LLaMAFactory team. Original copyright notices remain in source files.
+The exact upstream source revision of the supplied local snapshot is not recorded.
+The Apache License, Version 2.0 is reproduced in LICENSE.
+
+paper/acl.sty and paper/acl_natbib.bst are unmodified official ACL style files,
+retrieved at revision d5adc823ff0f80f98c80405ca0ab66c68e684409.
+https://github.com/acl-org/acl-style-files
+Their original notices and terms remain in those files, including the LPPL
+notice in acl_natbib.bst. They are not relicensed by the root LICENSE.
+
+Competition datasets, media and base-model weights are not included in this
+source release. Their respective access conditions and licenses apply.

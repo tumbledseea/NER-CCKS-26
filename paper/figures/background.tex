@@ -1,0 +1,24 @@
+\begin{tikzpicture}[
+  font=\scriptsize, >=Latex,
+  panel/.style={draw=blue!45!black, fill=blue!5, rounded corners=2pt,
+                align=center, inner sep=6pt},
+  flow/.style={->, thick, draw=blue!55!black}]
+\node[panel, text width=3.05cm] (text) at (0,0)
+  {\textbf{Tourism text}\\A historic bridge lies in a town.};
+\node[panel, text width=2.15cm] (image) at (3.2,0)
+  {\textbf{Entity images}\\Buildings / artifacts};
+\node[panel, text width=6.0cm, fill=orange!8, draw=orange!65!black]
+  (challenge) at (1.4,-1.25)
+  {\textbf{Extraction challenges}\\Entity granularity\quad|\quad Wording
+   \quad|\quad Visual grounding};
+\draw[flow] (text.south) -- (challenge.north -| text.south);
+\draw[flow] (image.south) -- (challenge.north -| image.south);
+\node[panel, text width=6.0cm, fill=green!7, draw=green!45!black]
+  (graph) at (1.4,-2.75)
+  {\textbf{Tourism knowledge graph}\\
+   Bridge $\xrightarrow{\text{located in}}$ Town\\
+   Bridge $\xrightarrow{\text{visual attribute}}$ Stone structure};
+\draw[flow] (challenge) -- (graph);
+\node[align=center, text=black!65] at (1.4,-3.65)
+  {Structured knowledge for retrieval, QA and cultural exploration};
+\end{tikzpicture}

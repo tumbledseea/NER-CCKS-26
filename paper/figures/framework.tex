@@ -1,0 +1,33 @@
+\begin{tikzpicture}[
+  font=\footnotesize, >=Latex,
+  box/.style={draw=blue!50!black, fill=blue!5, rounded corners=2pt,
+              align=center, text width=2.35cm, minimum height=1.05cm, inner sep=4pt},
+  flow/.style={->, thick, draw=blue!55!black}]
+\node[box] (text) at (0,0) {\textbf{Text input}\\Tourism passage};
+\node[box] (view) at (3.1,0) {\textbf{27B extractor}\\4 views $\times$ 7 samples};
+\node[box] (candidate) at (6.2,0) {\textbf{Candidate pairs}\\Entity votes + evidence};
+\node[box] (expert) at (9.3,0) {\textbf{32B expert}\\5 relation samples};
+\node[box] (fusion) at (12.4,0) {\textbf{Text fusion}\\Vote + constraints};
+\draw[flow] (text) -- (view);
+\draw[flow] (view) -- (candidate);
+\draw[flow] (candidate) -- (expert);
+\draw[flow] (expert) -- (fusion);
+\node[box, fill=green!6, draw=green!45!black] (image) at (0,-1.8)
+  {\textbf{Image + type}\\Three entity types};
+\node[box, fill=green!6, draw=green!45!black] (base) at (3.1,-1.8)
+  {\textbf{Base VLM LoRA}\\Shared visual\\training};
+\node[box, fill=green!6, draw=green!45!black] (type) at (6.2,-1.8)
+  {\textbf{Type specialists}\\10 samples per type};
+\node[box, fill=green!6, draw=green!45!black] (vote) at (9.3,-1.8)
+  {\textbf{Attribute fusion}\\Vocabulary + voting};
+\node[box, fill=orange!10, draw=orange!60!black] (output) at (12.4,-1.8)
+  {\textbf{Structured output}\\Entities + relations\\Visual attributes};
+\draw[flow] (image) -- (base);
+\draw[flow] (base) -- (type);
+\draw[flow] (type) -- (vote);
+\draw[flow] (vote) -- (output);
+\draw[flow] (fusion) -- (output);
+\node[align=center, font=\footnotesize, text=black!65] at (6.2,-3.25)
+  {Historical v7: add short relation descriptions after text fusion.\\
+   Fresh inference and the saved competition output remain separate artifacts.};
+\end{tikzpicture}

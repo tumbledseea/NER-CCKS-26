@@ -1,0 +1,42 @@
+### model
+model_name_or_path: __MODEL__
+adapter_name_or_path: __ADAPTER__
+trust_remote_code: true
+flash_attn: fa2
+image_max_pixels: __IMAGE_MAX_PIXELS__
+
+### method
+stage: sft
+do_predict: true
+finetuning_type: lora
+
+### generation
+max_new_tokens: 1536
+do_sample: __DO_SAMPLE__
+temperature: __TEMPERATURE__
+top_p: __TOP_P__
+num_beams: __NUM_BEAMS__
+repetition_penalty: __REPETITION_PENALTY__
+seed: __SEED__
+
+### dataset
+dataset_dir: __DATASET_DIR__
+dataset: __DATASET__
+eval_dataset: __DATASET__
+template: qwen3_5_nothink
+cutoff_len: 4096
+max_samples: 100000
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+enable_thinking: false
+
+predict_with_generate: true
+
+### output
+output_dir: __OUTPUT_DIR__
+overwrite_output_dir: true
+report_to: none
+
+### eval
+per_device_eval_batch_size: __EVAL_BATCH_SIZE__
+eval_strategy: "no"

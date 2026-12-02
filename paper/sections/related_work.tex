@@ -1,0 +1,93 @@
+\section{Related Work}
+\subsection{Generative Information Extraction}
+Generative extraction replaces separate output heads with a language model
+that emits an encoding of the target structure. REBEL
+\citep{huguet-cabot-navigli-2021-rebel-relation} linearizes relation triples
+for sequence-to-sequence prediction. Its formulation makes relation
+extraction accessible through textual decoding rather than a separate
+classification decision for every possible relation. UIE
+\citep{lu-etal-2022-unified} extends the text-to-structure perspective across
+heterogeneous extraction tasks, using a structural extraction language and
+schema-based instructions to specify what to extract. DeepStruct
+\citep{wang-etal-2022-deepstruct} studies structure-generating pretraining
+as a transferable foundation for multiple structured prediction tasks.
+Together, these approaches establish structured generation as a general
+modeling choice rather than a new contribution of the present system.
+
+GenIE \citep{josifoski-etal-2022-genie} focuses on closed information
+extraction, generating entity and relation sequences under knowledge-base
+schema constraints. Our setting differs in two respects. Entity predictions
+are name strings rather than identifiers selected from a complete knowledge
+base, and relation descriptions are free text rather than choices from a
+fixed predicate inventory. Consequently, JSON validity and endpoint
+consistency can be enforced, but the decoder cannot guarantee the
+semantic acceptability of every description by enumerating a closed schema.
+This motivates a separate evidence-conditioned relation decision.
+
+The four views used here are also narrower than a universal task language.
+They encode the same local entity--relation target with different grouping
+decisions. We do not introduce a replacement for the general representation
+systems above. Instead, we ask whether multiple equivalent serializations
+provide useful candidate diversity within a small domain-specific system.
+
+\subsection{Instructions and Schema Representation}
+Instruction-based extraction makes the requested output part of the model
+input. Instruct and Extract \citep{jiao-etal-2023-instruct} studies on-demand
+extraction driven by user instructions and structured tabular outputs.
+KnowCoder \citep{li-etal-2024-knowcoder} represents structured knowledge
+and extraction schemas through code generation. These works highlight
+different ways to communicate extraction requirements to a language model:
+natural-language instructions, output schemas and program-like structures.
+Our implementation uses natural-language annotation guidelines and JSON
+shapes, with the same conversion utilities at training and inference time.
+
+The emphasis here is consistency between representations and their parsers.
+A relation grouped by its object must be converted back to the original
+subject-to-object direction. Likewise, a triple array and a relation
+dictionary should yield the same normalized record. This is an interface
+design requirement, not evidence that one serialization is universally
+better. We therefore distinguish representation choice from the separate
+question of whether combining representations improves held-out extraction.
+
+\subsection{Joint Extraction and Pipeline Specialization}
+Joint modeling is appealing because entity and relation predictions constrain
+one another, but task decomposition remains competitive. The pipeline of
+\citet{zhong-chen-2021-frustratingly} uses independent entity and relation
+encoders and demonstrates the importance of their distinct contextual
+representations. Our architecture follows the broader idea that relation
+decisions can benefit from specialization, while using autoregressive models
+and generated descriptions rather than the same encoder-based formulation.
+
+The distinction matters when assessing errors. An entity absent from the
+candidate set cannot normally be recovered by a downstream relation expert.
+Conversely, high-recall candidates can impose a considerable verification
+cost. We retain a joint generator for candidate discovery and place the
+separate expert after explicit entity and pair construction. The system thus
+combines joint candidate generation with a pipelined acceptance stage;
+its trade-offs should be measured at both boundaries.
+
+\subsection{Prediction Diversity and Sample Aggregation}
+Output organization is one source of variation in autoregressive systems.
+\citet{lu-etal-2022-fantastically} show sensitivity to the ordering of few-shot
+prompt examples. That result concerns input demonstrations, whereas our
+views change the organization of generated facts. It provides motivation
+for examining representation sensitivity, not direct evidence for the
+effectiveness of our output-view ensemble.
+
+Self-consistency \citep{wang2023selfconsistency} aggregates answers reached
+through sampled reasoning paths. We similarly exploit repeated generation,
+but vote over extracted entities, relation descriptions and attributes;
+the implemented extraction path does not require generated reasoning traces.
+Samples share a model and often a prompt, so their votes are correlated.
+Frequency is therefore an empirical support signal, not a calibrated
+probability of correctness. A fair view-diversity experiment must compare
+against single-view sampling at a matched computational budget.
+
+\subsection{Multimodal Extraction and Efficient Adaptation}
+Grounded multimodal universal extraction
+\citep{zhang-etal-2024-recognizing} broadens structured extraction across
+modalities and explicitly considers fine-grained grounding. Our visual
+branch has a more restricted role: given an image and an entity type, it
+predicts the task's attribute fields. It does not align every textual mention
+to an image region or perform unrestricted cross-modal entity linking.
+Type-specific adapters encode differences in the applicable attribute schema.

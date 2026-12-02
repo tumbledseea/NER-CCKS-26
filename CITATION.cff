@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software repository until paper metadata is available."
+title: "NER-CCKS-26: Generative Tourism Knowledge Extraction"
+type: software
+authors:
+  - name: "tumbledseea"
+repository-code: "https://github.com/tumbledseea/NER-CCKS-26"
+url: "https://github.com/tumbledseea/NER-CCKS-26"
+license: Apache-2.0

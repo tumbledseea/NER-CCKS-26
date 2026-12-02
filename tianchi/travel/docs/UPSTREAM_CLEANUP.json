@@ -1,0 +1,1741 @@
+{
+  "scope": "upstream default code, examples and datasets only",
+  "files": [
+    {
+      "path": "data/alpaca_en_demo.json",
+      "bytes": 859893,
+      "sha256": "bcc37c64db1a739a0789a1b81f251146fcf4459f903474bc9e3c21bbb5628318"
+    },
+    {
+      "path": "data/alpaca_zh_demo.json",
+      "bytes": 636036,
+      "sha256": "d5a4be46ae70d23a461ffc16048069324c0865ee9aa0c8730e21ac4b65ea0f08"
+    },
+    {
+      "path": "data/c4_demo.jsonl",
+      "bytes": 747189,
+      "sha256": "f51528081ef22279f2840c02c4cd7cdfc372138be0817c5b8714d200af692b78"
+    },
+    {
+      "path": "data/dpo_en_demo.json",
+      "bytes": 1575286,
+      "sha256": "b949be2421cfa62744afcf1b479f95b299d643d1a4c1c97d1341b314a1aa5cb3"
+    },
+    {
+      "path": "data/dpo_zh_demo.json",
+      "bytes": 853311,
+      "sha256": "9ea7206bc1a45df8b7811d1fc02d5555c65379d05905f343da88f221ff145376"
+    },
+    {
+      "path": "data/glaive_toolcall_en_demo.json",
+      "bytes": 738925,
+      "sha256": "8b84773e44e71881f32490080350734cad3069dc227eafd771ccfb80732f6437"
+    },
+    {
+      "path": "data/glaive_toolcall_zh_demo.json",
+      "bytes": 680684,
+      "sha256": "d5bbc25b250ff7578ea339abe90a612511866d9beb1ea3b66d094b4f250c9c50"
+    },
+    {
+      "path": "data/identity.json",
+      "bytes": 20306,
+      "sha256": "fd029da7dd3df283ed034c82375d16d125a7b07cf1cb0316d03fb8743057d5f2"
+    },
+    {
+      "path": "data/kto_en_demo.json",
+      "bytes": 913519,
+      "sha256": "9891687dea7c00e54af2e39534085c151ce3462d073574eeff2af927cc56fb74"
+    },
+    {
+      "path": "data/mllm_audio_demo.json",
+      "bytes": 877,
+      "sha256": "01dc8fa923c29ef72a9d30392e34c5708c272011835fb245cbe183a7786f0ca5"
+    },
+    {
+      "path": "data/mllm_demo.json",
+      "bytes": 3301,
+      "sha256": "0732db8e2351bc22233268e2956bed1f66c75343c27bdc08b80b2a47e12c7f24"
+    },
+    {
+      "path": "data/mllm_video_audio_demo.json",
+      "bytes": 1071,
+      "sha256": "f3c8b836c67fb4aa08c7294a99e4efca57840ed5df51cb159e4c7269ea826278"
+    },
+    {
+      "path": "data/mllm_video_demo.json",
+      "bytes": 828,
+      "sha256": "53cf8320bb1aaa7303af24a3714acbf768c8be942798070aa80363caba1e02ed"
+    },
+    {
+      "path": "data/reason_tool_use_demo_50.jsonl",
+      "bytes": 258817,
+      "sha256": "6e1f0d3cbb8b0a6c73362bd42c33fa45256e7c8cb8ae74608ec7f9c6774b7e4e"
+    },
+    {
+      "path": "data/v1_dpo_demo.jsonl",
+      "bytes": 29114,
+      "sha256": "ff734cc0fd75d01b4b6d143573403719f3a1f13d295ea42ef19ae8b86740285c"
+    },
+    {
+      "path": "data/v1_dpo_demo.yaml",
+      "bytes": 89,
+      "sha256": "04533b4cd4f4602d16d22f17f0301ddd63a1a1681f55cb2fecdc041ec7730006"
+    },
+    {
+      "path": "data/v1_sft_demo.jsonl",
+      "bytes": 444089,
+      "sha256": "a69bf0e0cc728835b3923ea41d328b5a28f317cf20401202cfe550ded4d86642"
+    },
+    {
+      "path": "data/v1_sft_demo.yaml",
+      "bytes": 170,
+      "sha256": "63fe062d052e5547c416ae5a92d374992e81f7d061aab6aeef290afacb87dd20"
+    },
+    {
+      "path": "data/wiki_demo.txt",
+      "bytes": 1028326,
+      "sha256": "69c0c4d067a95a1a65022f2ae1efff9654b1953b09f206f8832620ebbffa0daf"
+    },
+    {
+      "path": "examples/accelerate/fsdp2_config.yaml",
+      "bytes": 592,
+      "sha256": "01f6350f26f248485e82c6ce967ddc24dc7bd2fd40c4f9f7e820110f876d2fda"
+    },
+    {
+      "path": "examples/accelerate/fsdp2_config_qwen35.yaml",
+      "bytes": 607,
+      "sha256": "fa7041bf2317c402277537f932eeaed1ffe2bc141ad6425db118c862dcc6801e"
+    },
+    {
+      "path": "examples/accelerate/fsdp_config.yaml",
+      "bytes": 707,
+      "sha256": "073b7728b35c29e3f90d577b0f94637985fb8145bd13a36b5aecf15f03403578"
+    },
+    {
+      "path": "examples/accelerate/fsdp_config_multiple_nodes.yaml",
+      "bytes": 1323,
+      "sha256": "aa80231e6b8527aa89d2673b6f71f86b72695d0db90557535a500f6cae9b5e1c"
+    },
+    {
+      "path": "examples/accelerate/fsdp_config_offload.yaml",
+      "bytes": 743,
+      "sha256": "5c6ad3c976ab4072996a6144b1ab875117767c75dad12cb531f11c303fcf3100"
+    },
+    {
+      "path": "examples/ascend/qwen3_5_full_sft_fsdp2.yaml",
+      "bytes": 1074,
+      "sha256": "aa13519be15ec197d79fad110f37da9792b6b2f74cd4d3e0dc5e6efe7e66e90d"
+    },
+    {
+      "path": "examples/ascend/qwen3_full_sft_fsdp2.yaml",
+      "bytes": 990,
+      "sha256": "18f1da6464eb022680ef48328debe7c3418347e104211e93fa71ddc1f45c3044"
+    },
+    {
+      "path": "examples/ascend/qwen3moe_full_sft_fsdp.yaml",
+      "bytes": 1057,
+      "sha256": "0ec7fe016b49d6359c0ff0f91b54f178d553fbe66922b6615e78b06f4e723f39"
+    },
+    {
+      "path": "examples/ascend/qwen3vlmoe_full_sft_fsdp2.yaml",
+      "bytes": 1126,
+      "sha256": "a6a9443e8ae871f88337510acf644afa8b70fbe533da6c759bcae2128ebdb685"
+    },
+    {
+      "path": "examples/ascend/qwen3vlmoe_lora_sft_fsdp.yaml",
+      "bytes": 972,
+      "sha256": "78fa82cc275b8b30c272421be141f3b7c3802ffc3554b2bf25d574a9da0ec03d"
+    },
+    {
+      "path": "examples/deepspeed/ds_z0_config.json",
+      "bytes": 665,
+      "sha256": "23b32657357a5f71ce39a0ebd02833857000e69049dd0b3c74ac16a9567e2d89"
+    },
+    {
+      "path": "examples/deepspeed/ds_z2_autotp_config.json",
+      "bytes": 835,
+      "sha256": "5c0becb0b888848a9b202516371f69ce317a6de3342a2edc295b37855af68b84"
+    },
+    {
+      "path": "examples/deepspeed/ds_z2_config.json",
+      "bytes": 665,
+      "sha256": "dd629b5aff122d378486a6a29496c41489528782857d7c0520a97301f575f1f1"
+    },
+    {
+      "path": "examples/deepspeed/ds_z2_offload_config.json",
+      "bytes": 747,
+      "sha256": "85a841627c56f9d31772d0bfed85775448eda16df12942f57bcce12804499b27"
+    },
+    {
+      "path": "examples/deepspeed/ds_z3_config.json",
+      "bytes": 789,
+      "sha256": "6e2753c870561658babe45922114f14ad899d5e4cfb6deb38fe47935ee60dc6f"
+    },
+    {
+      "path": "examples/deepspeed/ds_z3_fp8_config.json",
+      "bytes": 1110,
+      "sha256": "d81e3c7310fbf6f1e93b5766b58aa4a20c8c103ade59fdc3f2dadba1840ecf50"
+    },
+    {
+      "path": "examples/deepspeed/ds_z3_offload_config.json",
+      "bytes": 949,
+      "sha256": "9faa0da796c69e0e932ca57056c1793491cca8544de09c05e08dbddf63f34fca"
+    },
+    {
+      "path": "examples/extras/adam_mini/qwen2_full_sft.yaml",
+      "bytes": 849,
+      "sha256": "7c46fb320bb73284f622bd9aea4ee9ec10b493dd124d08c2def1882ad2e998df"
+    },
+    {
+      "path": "examples/extras/apollo/llama3_full_sft.yaml",
+      "bytes": 1052,
+      "sha256": "d39efec90602ffa29d5e54d1bcee5b8e1baff33e1b473c99d7b701dfa5cc765f"
+    },
+    {
+      "path": "examples/extras/asft/llama2_full_asft.yaml",
+      "bytes": 889,
+      "sha256": "23e346c6ae9ca99ea93ea96d459d2142b5f1c3832ced8de428df1bb3754f546e"
+    },
+    {
+      "path": "examples/extras/asft/qwen2_full_asft.yaml",
+      "bytes": 888,
+      "sha256": "8a62ba24d5206e7453eecd1d3b6fa25a65788ebffeb87aef31ccdcdb3a7a058b"
+    },
+    {
+      "path": "examples/extras/badam/llama3_full_sft.yaml",
+      "bytes": 963,
+      "sha256": "03f3fcf74fbdef6ddcf336ea1cb13943ff307d3baebc80c08da811be98ef5005"
+    },
+    {
+      "path": "examples/extras/dft/qwen2_full_sft.yaml",
+      "bytes": 848,
+      "sha256": "2331d60d2576d01f36875a253811a81ce2aa91dead9b6163627f5aee8b74e52a"
+    },
+    {
+      "path": "examples/extras/eaft/qwen25_05b_eaft_full.yaml",
+      "bytes": 753,
+      "sha256": "a038db3f0f65b9a40a2546a512d2d4f4392a348ff2cf8801b0fcb7aee885c180"
+    },
+    {
+      "path": "examples/extras/fp8/llama3_fp8_deepspeed_sft.yaml",
+      "bytes": 1175,
+      "sha256": "90a735e179a99f59589e661d9d535ea60715d30d5235ad15a4ec2ef1477abb9c"
+    },
+    {
+      "path": "examples/extras/fp8/llama3_fp8_fsdp_sft.yaml",
+      "bytes": 1268,
+      "sha256": "0de3ecb860e81d66835df445e11ea30c6c3aa0b5a4cd68886fa3a767166dfccc"
+    },
+    {
+      "path": "examples/extras/fsdp_qlora/llama3_lora_sft.yaml",
+      "bytes": 891,
+      "sha256": "b2b1a3456cd6550d20ac9e52d0bb648e1518ee8b9aa46ae5520d5b93117aa57d"
+    },
+    {
+      "path": "examples/extras/fsdp_qlora/train.sh",
+      "bytes": 222,
+      "sha256": "08decc1264a2febd7cd46b38bbcde6bf32b1ec30570bf98a62f9d55b23285293"
+    },
+    {
+      "path": "examples/extras/galore/llama3_full_sft.yaml",
+      "bytes": 1024,
+      "sha256": "a16d86014b3a03f2e293a5d170d9e3edfd83317ed5ebe81bf85b69c5d2eb288a"
+    },
+    {
+      "path": "examples/extras/llama_pro/expand.sh",
+      "bytes": 165,
+      "sha256": "19bf84bf6215dc51324c10cb7549ed3f67b112173197c94aeb6f3cc8c57f5078"
+    },
+    {
+      "path": "examples/extras/llama_pro/llama3_freeze_sft.yaml",
+      "bytes": 911,
+      "sha256": "b4f9896177d9a7f54921999290af10b929f71e77d629dac315458eaf60a23f17"
+    },
+    {
+      "path": "examples/extras/loraplus/llama3_lora_sft.yaml",
+      "bytes": 895,
+      "sha256": "3dc0dd69155cac67b75c7ac8866aa3cb3a4d1112030abc265b1e9dd4e834d720"
+    },
+    {
+      "path": "examples/extras/mod/llama3_full_sft.yaml",
+      "bytes": 901,
+      "sha256": "b5739b944dbad6a7cf2399f5008f35712be661d12c373e3c12d8214586b0196d"
+    },
+    {
+      "path": "examples/extras/multi_tokens/tokens_cfg.yaml",
+      "bytes": 1083,
+      "sha256": "12723923b4337deb69369074c9ef37d2c55fc2b3d956adc17d8babe3e37e212d"
+    },
+    {
+      "path": "examples/extras/muon/qwen2_full_sft.yaml",
+      "bytes": 844,
+      "sha256": "39f72012bacfef4b7f73420a30028eb3957df85f7fa912d14d73849672530dc3"
+    },
+    {
+      "path": "examples/extras/nlg_eval/llama3_lora_predict.yaml",
+      "bytes": 745,
+      "sha256": "264f4c89bc7c748cd38c85765483e96380a4afb16f0d385832719b2688827b0c"
+    },
+    {
+      "path": "examples/extras/oft/llama3_oft_sft.yaml",
+      "bytes": 934,
+      "sha256": "558f05f81cae9bef604aa905a1ca18ba751caa8593f66b0caa0cd49c31cdbc1e"
+    },
+    {
+      "path": "examples/extras/oft/qwen2_5vl_oft_sft.yaml",
+      "bytes": 985,
+      "sha256": "faf5999f6e547c6b03f866be814147f2be6d1afafbc74cebd0e674a7cab606d2"
+    },
+    {
+      "path": "examples/extras/pissa/init.sh",
+      "bytes": 147,
+      "sha256": "145887c5277327773288b07231e7898e593971f7830a1055aebaaa0010ea9f11"
+    },
+    {
+      "path": "examples/extras/pissa/llama3_lora_sft.yaml",
+      "bytes": 923,
+      "sha256": "ae372083a7bf44427654513607977b0208834b209d4fa8f7146ff12f4f37d8d2"
+    },
+    {
+      "path": "examples/extras/qoft/llama3_oft_sft_awq.yaml",
+      "bytes": 878,
+      "sha256": "7370ea107e5de9de02d2a0965016d1913cb5b5d15247c1bdde29fd4125656867"
+    },
+    {
+      "path": "examples/extras/qoft/llama3_oft_sft_bnb_npu.yaml",
+      "bytes": 946,
+      "sha256": "ad014c455736197992e3ea91ce8f0a85c5c782768b2ecf25004196026a3ed2e7"
+    },
+    {
+      "path": "examples/extras/qoft/llama3_oft_sft_gptq.yaml",
+      "bytes": 879,
+      "sha256": "042154ab29abb85bd029ce4ffae777ff0ed576d0da78c7aeda85e05d92774bde"
+    },
+    {
+      "path": "examples/inference/qwen3.yaml",
+      "bytes": 178,
+      "sha256": "b16b8ddd0d0b8e49b23def0cb3baff445180d08194ba6c96458f787990bc0962"
+    },
+    {
+      "path": "examples/inference/qwen3_full_sft.yaml",
+      "bytes": 174,
+      "sha256": "eb25b90ae990cdddda2a6a27d9bcc62966166dd711a82ea8396e33a70b997a6a"
+    },
+    {
+      "path": "examples/inference/qwen3_lora_sft.yaml",
+      "bytes": 224,
+      "sha256": "a18fab36b3b4e009631988f665d688c0058cfff5ed87df77d97d91738678ef6b"
+    },
+    {
+      "path": "examples/inference/qwen3vl.yaml",
+      "bytes": 179,
+      "sha256": "44440bc0154faf7a6a41ad77142361f9c9a148ac9b5a9962ef3a209ccf1d7723"
+    },
+    {
+      "path": "examples/ktransformers/accelerate/fsdp2_kt_bf16.yaml",
+      "bytes": 677,
+      "sha256": "000be85c8d8881b39958750d7e163082d65c64af4b698dfdcf507c84bb6b1fbf"
+    },
+    {
+      "path": "examples/ktransformers/accelerate/fsdp2_kt_int4.yaml",
+      "bytes": 684,
+      "sha256": "82964029f41a3216f6c77ff351af83c700768e6129b2ee961ab872aa352cc1a8"
+    },
+    {
+      "path": "examples/ktransformers/accelerate/fsdp2_kt_int8.yaml",
+      "bytes": 684,
+      "sha256": "ea90274608a654ebcd5f23df580d894ad2435f57f1da519e4c8825bcb1f7cd5a"
+    },
+    {
+      "path": "examples/ktransformers/accelerate/fsdp2_kt_int8_1gpu.yaml",
+      "bytes": 683,
+      "sha256": "78919f9b6427d39cadde7b44f22ecce8b4e2cd4dcbc513dabf855cbd10e82ca0"
+    },
+    {
+      "path": "examples/ktransformers/accelerate/fsdp2_kt_int8_8gpu.yaml",
+      "bytes": 684,
+      "sha256": "a6f11cb5efa94e226ee05f2d136629c5b5bcc724897716fb0b20a1a5a071e5b1"
+    },
+    {
+      "path": "examples/ktransformers/train_lora/deepseek_v2_lora_sft_kt.yaml",
+      "bytes": 1054,
+      "sha256": "7eba7cadd3e6a2fd51a56d63f456c82a855fffc62158da1d482b2e22fbaa5660"
+    },
+    {
+      "path": "examples/ktransformers/train_lora/deepseek_v3_lora_sft_kt.yaml",
+      "bytes": 1098,
+      "sha256": "059d1717a65b825d02b36665fd26e1e30a6ec75c424ef2de318508a651117c83"
+    },
+    {
+      "path": "examples/ktransformers/train_lora/qwen3_5moe_lora_sft_kt.yaml",
+      "bytes": 1175,
+      "sha256": "9656dbec827c9ad12126e704d1fbfcf496ea9abb922b2ee018f76498d61aa69f"
+    },
+    {
+      "path": "examples/ktransformers/train_lora/qwen3moe_lora_sft_kt.yaml",
+      "bytes": 1102,
+      "sha256": "77a79bc4dd996314ecaf01e9c926514ccc8a6306bd066361c4d4139051c615d9"
+    },
+    {
+      "path": "examples/megatron/qwen2_vl_full.yaml",
+      "bytes": 656,
+      "sha256": "8b9688cfd2838a7af148834fd28c335c9e1bcf88203944c382051e8849896918"
+    },
+    {
+      "path": "examples/megatron/qwen3_moe_full.yaml",
+      "bytes": 862,
+      "sha256": "98585218b11df67949ce03046ba191ced235a31db6bcaeb8ca57ab92748445fc"
+    },
+    {
+      "path": "examples/merge_lora/qwen3_full_sft.yaml",
+      "bytes": 235,
+      "sha256": "ea10f434c870626118803ff83ad0f57aafeca9d4e813b2743d8ca4695dc6eeb9"
+    },
+    {
+      "path": "examples/merge_lora/qwen3_gptq.yaml",
+      "bytes": 308,
+      "sha256": "9974469b1691a1bfefeccc5de2d019ea9ae32533dfc622ba256c1d56961608e7"
+    },
+    {
+      "path": "examples/merge_lora/qwen3_lora_sft.yaml",
+      "bytes": 370,
+      "sha256": "f3367e6bd26c58d44d4bcff2ef2b44570fbd846ec19edfb33ccecbad44b54e7f"
+    },
+    {
+      "path": "examples/merge_lora/qwen3vl_lora_sft.yaml",
+      "bytes": 377,
+      "sha256": "edc5b282fefcfca91d282943fa5e6956f1aa3b26bf86d0ad451c9eb1fccebf1f"
+    },
+    {
+      "path": "examples/train_full/qwen3_full_sft.yaml",
+      "bytes": 995,
+      "sha256": "55c2e16e8efa8df9052420f7b74370bd16da1938243c8a7a2907d2111515ad29"
+    },
+    {
+      "path": "examples/train_full/qwen3vl_full_sft.yaml",
+      "bytes": 1047,
+      "sha256": "5b53357e59a8a9686490ae36ab15a923d8750ba9d0d6d8741a893470b442d4bc"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_dpo.yaml",
+      "bytes": 967,
+      "sha256": "5f5789af8de771693746eda5dd59386329f119ae4a83e6ab25fbf717042d9b6b"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_kto.yaml",
+      "bytes": 827,
+      "sha256": "563544ab7485c37002c18e36da19b84993a904728c11d4d3ed04e378a6d2a2bc"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_pretrain.yaml",
+      "bytes": 864,
+      "sha256": "4ee61bdb1238f4235f667651f0f6086a001c0b9a226b1c51d8902f89e434e21b"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_reward.yaml",
+      "bytes": 894,
+      "sha256": "e4e8ffbfb4a1b810c47581ca9a1ebfe784ce84a486f9296077090b460a9a1f65"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_sft.sh",
+      "bytes": 873,
+      "sha256": "9a27b7f394565d3e71769ffa5113f5bee078a2ab79c6a60c08f87bfa96bc2cdd"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_sft.yaml",
+      "bytes": 907,
+      "sha256": "783c247613e0c46c4b4ea5c6627acd5387d939af91f22a9d6a9efdb4996147ae"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_sft_ds3.yaml",
+      "bytes": 1025,
+      "sha256": "b18c6f2a61e4251e01277aeff6949f32a0562e56c4a81c8bd1bf01ed08647d0e"
+    },
+    {
+      "path": "examples/train_lora/qwen3_lora_sft_ray.yaml",
+      "bytes": 1178,
+      "sha256": "9d47ab0e58090c1c945d5ca8701dc7001d6c85dc4bb0374232292615c5a0d41b"
+    },
+    {
+      "path": "examples/train_lora/qwen3_preprocess.yaml",
+      "bytes": 436,
+      "sha256": "e0465f406a05c6775c677b1c5dc264818f6de02edb0442bd936d7c60e8c2af0a"
+    },
+    {
+      "path": "examples/train_lora/qwen3vl_lora_dpo.yaml",
+      "bytes": 987,
+      "sha256": "28715cd7f9cde56d5e23e17b5d5b611fbb4b57b4656a9efc81b090672bef90b4"
+    },
+    {
+      "path": "examples/train_lora/qwen3vl_lora_sft.yaml",
+      "bytes": 965,
+      "sha256": "995ce21d3e812a218967f04b6bdd2aa236d1ecfb3ae2c672fb8bbbb2b8475e40"
+    },
+    {
+      "path": "examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+      "bytes": 865,
+      "sha256": "38c03f7259f4d603bbe0ef9c36c91248c9c03067a09feb821d6c3f7214463327"
+    },
+    {
+      "path": "examples/train_qlora/llama3_lora_sft_awq.yaml",
+      "bytes": 853,
+      "sha256": "d4cfe77d4184c4b0bb107e50ae0735944a1df3717a9f2a4ff0ae002fdb947497"
+    },
+    {
+      "path": "examples/train_qlora/llama3_lora_sft_gptq.yaml",
+      "bytes": 854,
+      "sha256": "2e1b50400cfd60d0395d6b39280fa0e5237bd27c97cbbc5f8fb8deb83fa35afb"
+    },
+    {
+      "path": "examples/train_qlora/qwen3_lora_sft_bnb_npu.yaml",
+      "bytes": 919,
+      "sha256": "cf0fd5a3d5fea190c568f756e4539db6ffe0bc07a65d36e5faa1f4fdee24cfc4"
+    },
+    {
+      "path": "examples/train_qlora/qwen3_lora_sft_otfq.yaml",
+      "bytes": 983,
+      "sha256": "b6af2febde2a8df7a4070b602f52f52ae6996475731a1da86bbcbf2540e291a9"
+    },
+    {
+      "path": "examples/v1/train_batching_strategy/train_full_fsdp2_batching_normal.yaml",
+      "bytes": 548,
+      "sha256": "93b2d84250405b3d3cdda5c92bc73386821caf46eae28f5a29bc130181f36c97"
+    },
+    {
+      "path": "examples/v1/train_batching_strategy/train_full_fsdp2_dynamic_batching.yaml",
+      "bytes": 557,
+      "sha256": "37e62481b25e5dae4b910fb4e8be5847ab1ee893ae566bb549732e8ebe1393bd"
+    },
+    {
+      "path": "examples/v1/train_batching_strategy/train_full_fsdp2_padding_free.yaml",
+      "bytes": 568,
+      "sha256": "6827180346fd056302fdb5046ea1436ba9c3fdc144193d342e8b8c8e1abfae17"
+    },
+    {
+      "path": "examples/v1/train_freeze/train_freeze_sft.yaml",
+      "bytes": 711,
+      "sha256": "2986cf5a27c24a7387363cf71ba5e9b927d716e47ae567b3e93a50ec7c832b39"
+    },
+    {
+      "path": "examples/v1/train_full/train_full_deepspeed.yaml",
+      "bytes": 385,
+      "sha256": "f3fcd0a250d046216db26ce9f8d05af19f47661d385db4caef7341176753ad77"
+    },
+    {
+      "path": "examples/v1/train_full/train_full_fsdp2.yaml",
+      "bytes": 520,
+      "sha256": "cddbb7382705a4525509640235593615b0e5a44747d853247760e460c23bdb1f"
+    },
+    {
+      "path": "examples/v1/train_full/train_full_liger_kernel.yaml",
+      "bytes": 528,
+      "sha256": "bc52b67f88861606bf9b5e9bb18bea68654050ddb6ab9c7e10fc4f9d95a838bf"
+    },
+    {
+      "path": "examples/v1/train_full/train_full_ulysses_cp.yaml",
+      "bytes": 362,
+      "sha256": "be44b8f2d00f9b6c45e5111438c49deec2283ff0190a0e5e95fd17a9df6ccded"
+    },
+    {
+      "path": "examples/v1/train_lora/export_lora.yaml",
+      "bytes": 161,
+      "sha256": "5bc6bb96ab1f2b0ade5a885cae96ba80cd4f88b18a4e4d518a00161ba67f2204"
+    },
+    {
+      "path": "examples/v1/train_lora/train_lora_sft.yaml",
+      "bytes": 524,
+      "sha256": "bec48ef3f36e9c647f5fde8a47b5cb5ea853aab1206e43962b1afcc6618f3775"
+    },
+    {
+      "path": "examples/v1/train_lora/train_lora_sft_rank0.yaml",
+      "bytes": 571,
+      "sha256": "a9518ba3f5653983ac7930d995a3d054de0fa7b87cb6ca36689550ad247b0b99"
+    },
+    {
+      "path": "examples/v1/train_qlora/quantization.yaml",
+      "bytes": 753,
+      "sha256": "edfba3ebb1775cf78bf8c21162179171f40f79ace046164ec3176898a55e4078"
+    },
+    {
+      "path": "scripts/api_example/test_image.py",
+      "bytes": 2318,
+      "sha256": "25694630a06dbe72a1112f080f39cf68f942ceb775322d1c439e4cf591fb74e3"
+    },
+    {
+      "path": "scripts/api_example/test_toolcall.py",
+      "bytes": 3083,
+      "sha256": "e1def000620f02dea208ebf228edacd49b8c9960a3668b395fbb17c62cdc983e"
+    },
+    {
+      "path": "scripts/bench_qwen.py",
+      "bytes": 7100,
+      "sha256": "eb5fbffb6073a2e4fb2d92254df14b11ac8f9e4ccc52c4928c9bf511755934c8"
+    },
+    {
+      "path": "scripts/convert_ckpt/llamafy_baichuan2.py",
+      "bytes": 4689,
+      "sha256": "6e0d34a4c4115492ff0303cc386d3028ef0a79e40e800e4ab3b88c817a8f9f0c"
+    },
+    {
+      "path": "scripts/convert_ckpt/llamafy_qwen.py",
+      "bytes": 7506,
+      "sha256": "869fba907f322bd5c38f6fec8c7e8d2ececc7156fb1672c819c444546417780e"
+    },
+    {
+      "path": "scripts/convert_ckpt/tiny_llama4.py",
+      "bytes": 1412,
+      "sha256": "e6994e05d7c582aa66b90236d3d00d3f11dcbe6114329ed454f2079a7a321fee"
+    },
+    {
+      "path": "scripts/convert_ckpt/tiny_qwen3.py",
+      "bytes": 1219,
+      "sha256": "9d25c89594e87855d4ec58f54919aa32b42f9b4832eb48a1fa5ac9bbd8a02689"
+    },
+    {
+      "path": "scripts/dcp2hf.py",
+      "bytes": 2703,
+      "sha256": "c35bb88695973f181ee27fe9cc1ec9f0cb20bc3d6113d5b190f7f26ce6304ce6"
+    },
+    {
+      "path": "scripts/eval_bleu_rouge.py",
+      "bytes": 2567,
+      "sha256": "06f92d66161495ed2d1b8785fc979848cdbb32bb4f04cd258e5ffaabe43c4252"
+    },
+    {
+      "path": "scripts/hf2dcp.py",
+      "bytes": 2040,
+      "sha256": "e3f171ee38a1cbc25cfdceaa4cfbab918eb21fcb6f68512f321454836d4b9a56"
+    },
+    {
+      "path": "scripts/llama_pro.py",
+      "bytes": 5392,
+      "sha256": "794f5b0e1dd2c51c3f825025de42e96a3491ff609e4fbda9f823e8336f2b359e"
+    },
+    {
+      "path": "scripts/loftq_init.py",
+      "bytes": 3321,
+      "sha256": "7719d96f691bbde7dc158f8d973fad50a1d6dd10fba27bc00e36f7b8c8506f3d"
+    },
+    {
+      "path": "scripts/megatron_merge.py",
+      "bytes": 4685,
+      "sha256": "37cf9a4445ebb9cd52420096c0a0307387e13b1559523d55f6582c00534f8c9c"
+    },
+    {
+      "path": "scripts/pissa_init.py",
+      "bytes": 3209,
+      "sha256": "cb91ec33f2f5c96b3f840df6664750ceb30f5508aa426fe7e59b317b672feef7"
+    },
+    {
+      "path": "scripts/qwen_omni_merge.py",
+      "bytes": 6404,
+      "sha256": "eff58e5bc3783959dcaff3412f5b22d922e6c4399696d6eb24f61aaebab28b7c"
+    },
+    {
+      "path": "scripts/stat_utils/cal_flops.py",
+      "bytes": 1887,
+      "sha256": "5e73f1d7e4de332e5032687d47f2dcb6818a3511252c7c310ff32a33972ad9b8"
+    },
+    {
+      "path": "scripts/stat_utils/cal_lr.py",
+      "bytes": 3921,
+      "sha256": "85475e6c809a2f5accb4ac385293a58cce1db5ac3dc42375fa26f5c604f805f4"
+    },
+    {
+      "path": "scripts/stat_utils/cal_mfu.py",
+      "bytes": 5782,
+      "sha256": "9ce7b30a94ccf50539edd67337924d5d82cc25a8806a5a195d378afcdf850bf6"
+    },
+    {
+      "path": "scripts/stat_utils/cal_ppl.py",
+      "bytes": 5493,
+      "sha256": "453a1e42139c9eb5982ccd24caee45e02039c36aa0e3e3510570715300b2489a"
+    },
+    {
+      "path": "scripts/stat_utils/length_cdf.py",
+      "bytes": 2494,
+      "sha256": "1df5471b1d90a5daa0d59547cb5032bc8fa2c4af5de160520d42df757f6065e3"
+    },
+    {
+      "path": "src/api.py",
+      "bytes": 1034,
+      "sha256": "0b71f05f83c8f33a5ee63be1587df5829196ce312929e838a927b75640197a3a"
+    },
+    {
+      "path": "src/llamafactory/api/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/api/app.py",
+      "bytes": 4452,
+      "sha256": "99369f350ca92c3efd87625505fc17bd185b6eafbd6c28b9551126a28197f6a3"
+    },
+    {
+      "path": "src/llamafactory/api/chat.py",
+      "bytes": 11819,
+      "sha256": "5405184e016ec364d6d900ee3b427d972199a957a27f73df394d7384d12f351f"
+    },
+    {
+      "path": "src/llamafactory/api/common.py",
+      "bytes": 3542,
+      "sha256": "86c278f4bca6ec354364aa108878f04c360e0e97b8163f6f107349b7a3e2ffa3"
+    },
+    {
+      "path": "src/llamafactory/api/protocol.py",
+      "bytes": 3890,
+      "sha256": "454cce01b6569af5b405fbeb52ef46c3865048015094e66d35350c4dcd4068f2"
+    },
+    {
+      "path": "src/llamafactory/chat/__init__.py",
+      "bytes": 697,
+      "sha256": "15f9960ed2e888daa1d3104a736d138927b3a86f4faf01446d2046da386eed9d"
+    },
+    {
+      "path": "src/llamafactory/chat/base_engine.py",
+      "bytes": 3069,
+      "sha256": "21f8f22fe96ee40d480591d419e54fb07b4743e2905d683d297571b668eba55f"
+    },
+    {
+      "path": "src/llamafactory/chat/chat_model.py",
+      "bytes": 7499,
+      "sha256": "b7d1a5051a8f81e9b3b8aa6f0fb1b888d8d7d79a42687dd53209e4f670a04b56"
+    },
+    {
+      "path": "src/llamafactory/chat/hf_engine.py",
+      "bytes": 16466,
+      "sha256": "af0bc6fe2acdc6ab05649b3650e9447f2d5ed4029a60d3241cbb088c1107aa20"
+    },
+    {
+      "path": "src/llamafactory/chat/sglang_engine.py",
+      "bytes": 12740,
+      "sha256": "5415a34ceeb8173763083b638b6bf37e33754e6643393baed1c1c719f2440766"
+    },
+    {
+      "path": "src/llamafactory/chat/vllm_engine.py",
+      "bytes": 11779,
+      "sha256": "5e7bd106547e388ada469cb464949b3d370c5adda7057a968d2250476e56aaf0"
+    },
+    {
+      "path": "src/llamafactory/data/processor/feedback.py",
+      "bytes": 6185,
+      "sha256": "b89300ebf41fa6db5e5cbf5019dd065468f97fa762858200cd9aa0cdcc07235a"
+    },
+    {
+      "path": "src/llamafactory/data/processor/pairwise.py",
+      "bytes": 5764,
+      "sha256": "c043d4f2ce8b7d56ee3af22aec8e188c5d58e7591bc9683c7f93c375e2fad271"
+    },
+    {
+      "path": "src/llamafactory/data/processor/pretrain.py",
+      "bytes": 2846,
+      "sha256": "87e17bc44a79cca7c504fb6a131403dfacc9a7cccec1cabc693f1b17053ad0fa"
+    },
+    {
+      "path": "src/llamafactory/eval/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/eval/evaluator.py",
+      "bytes": 7362,
+      "sha256": "133b27cfd5ee7aafcc9f0c8e69bcbffac9078fd78b50af9b3c7d5ac5580cb6c4"
+    },
+    {
+      "path": "src/llamafactory/eval/template.py",
+      "bytes": 2872,
+      "sha256": "07223c49634e8b8c0319b431d70c208f176e0ddda8782d1c758478d3c4e8e33e"
+    },
+    {
+      "path": "src/llamafactory/train/dpo/__init__.py",
+      "bytes": 641,
+      "sha256": "9b2dbca82aee3f7704500647336a7956d6029552020c1c5de7f1e2ec6d9cca9b"
+    },
+    {
+      "path": "src/llamafactory/train/dpo/trainer.py",
+      "bytes": 15897,
+      "sha256": "18e4df235abb1a667f73d7f71f1c69ed7e3efcaa2a181ead994b4ffcbfcd0a38"
+    },
+    {
+      "path": "src/llamafactory/train/dpo/workflow.py",
+      "bytes": 4397,
+      "sha256": "6335d87cba184b03d7f552789cdf01b8591f6dd7e9666e07fd566454d0f9ab6b"
+    },
+    {
+      "path": "src/llamafactory/train/hyper_parallel/__init__.py",
+      "bytes": 641,
+      "sha256": "27f7d9876d56309efd2bff46b8c10bbc034f37f8b1d9ddd2f1cd6b4a25cd88e5"
+    },
+    {
+      "path": "src/llamafactory/train/hyper_parallel/workflow.py",
+      "bytes": 7820,
+      "sha256": "38644d8fc59d95510d1dc7f8fd48b946058aed22d459d40f02503c86c4a239f7"
+    },
+    {
+      "path": "src/llamafactory/train/kto/__init__.py",
+      "bytes": 641,
+      "sha256": "40bade681d34f680959be317376ceadcea6504164debc937455a07900ce3692b"
+    },
+    {
+      "path": "src/llamafactory/train/kto/trainer.py",
+      "bytes": 13935,
+      "sha256": "d3de48842e55186c391a6311181e8239c5dbbf4d9a5a95f4b1e4d7d24c24df4a"
+    },
+    {
+      "path": "src/llamafactory/train/kto/workflow.py",
+      "bytes": 3997,
+      "sha256": "694d66cadb3d0f0e6e7611753e7067b78fdd2f99dccb4388fef783f8eb0d9777"
+    },
+    {
+      "path": "src/llamafactory/train/mca/__init__.py",
+      "bytes": 679,
+      "sha256": "ba72c89df2a9c836622adb550b513efcdf11465af981c688b2d58a2761b55338"
+    },
+    {
+      "path": "src/llamafactory/train/mca/trainer.py",
+      "bytes": 2834,
+      "sha256": "e53f5c8e8c67b4df994d60ee0e15ebac4c1a3de0354e522294128e8464e81613"
+    },
+    {
+      "path": "src/llamafactory/train/mca/workflow.py",
+      "bytes": 13876,
+      "sha256": "37532cc23ba41395541c41258f44432b8dff482018df2ad26ffd7f856f65708e"
+    },
+    {
+      "path": "src/llamafactory/train/ppo/__init__.py",
+      "bytes": 641,
+      "sha256": "f418101b642522951b2b24a9076b07afb09f2a16d5877dd4a352ab3603c56f0f"
+    },
+    {
+      "path": "src/llamafactory/train/ppo/ppo_utils.py",
+      "bytes": 3349,
+      "sha256": "776bdd79746ccfc86998dfa489b4339892d39d0101b896a1da93279f2dc86c59"
+    },
+    {
+      "path": "src/llamafactory/train/ppo/trainer.py",
+      "bytes": 23790,
+      "sha256": "09fe60d4215cf890aeefab4caa2eee11e106824620457c937dd0286057bc71b6"
+    },
+    {
+      "path": "src/llamafactory/train/ppo/workflow.py",
+      "bytes": 3405,
+      "sha256": "48f0037a8f8bf86ba85519c827db79428072a8b7f040964aa0f54ace7bde3ce2"
+    },
+    {
+      "path": "src/llamafactory/train/pt/__init__.py",
+      "bytes": 639,
+      "sha256": "bcb16c0d3e8aece0a6e5392ce746640ea9a23e3cfc26f89b979ce7d8bf8a37f3"
+    },
+    {
+      "path": "src/llamafactory/train/pt/trainer.py",
+      "bytes": 3691,
+      "sha256": "550e498e6adf20efb121097d5b484ae3ffc03c9b0995c00cbed7bb8f52100a18"
+    },
+    {
+      "path": "src/llamafactory/train/pt/workflow.py",
+      "bytes": 3872,
+      "sha256": "760130406928e26b464ed891ce793bc1b007f2166e47d8e80d76a7d0e07cb158"
+    },
+    {
+      "path": "src/llamafactory/train/rm/__init__.py",
+      "bytes": 639,
+      "sha256": "926652616e721319140a27d3aad3012a4ff5f1a55a61d77e042f815ae42c8488"
+    },
+    {
+      "path": "src/llamafactory/train/rm/metric.py",
+      "bytes": 1738,
+      "sha256": "a58f18701ea9b084d620a2d574e14bf7ba916a10025e144060b1ab18e4e33836"
+    },
+    {
+      "path": "src/llamafactory/train/rm/trainer.py",
+      "bytes": 6381,
+      "sha256": "0cb91bd0d025ed7f134c21bdb7b0d542c892424db3b950d41641b8a505fd290f"
+    },
+    {
+      "path": "src/llamafactory/train/rm/workflow.py",
+      "bytes": 4039,
+      "sha256": "b0d261c40f1a02360f7b65c6a02fa05f2736809ca4dcb89287deddd26ddc35b4"
+    },
+    {
+      "path": "src/llamafactory/train/test_utils.py",
+      "bytes": 4795,
+      "sha256": "95c0e3aece396a6400f6aae27603d945dade75ea18117a6bb7025397b57381ba"
+    },
+    {
+      "path": "src/llamafactory/v1/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/accelerator/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/accelerator/helper.py",
+      "bytes": 7089,
+      "sha256": "c01cfeecab553878f4530381f8c792eda858efe7e2dd1e565b75a58ba102e464"
+    },
+    {
+      "path": "src/llamafactory/v1/accelerator/interface.py",
+      "bytes": 9455,
+      "sha256": "802edf45a58a1990446106c55513fbf3b3b4fc754257f1ce21aa24a0b0d9744d"
+    },
+    {
+      "path": "src/llamafactory/v1/accelerator/profiler.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/config/__init__.py",
+      "bytes": 1140,
+      "sha256": "c12c0bea8a5400eaf9fcccaed7dd068d066e8d4469ff8ab3a194b1c5b71492fe"
+    },
+    {
+      "path": "src/llamafactory/v1/config/arg_parser.py",
+      "bytes": 2998,
+      "sha256": "5edf8dbd57f9b7ec48ca13ddaa4f7e40a1eb53fcff11d49ad7806ce1a9942801"
+    },
+    {
+      "path": "src/llamafactory/v1/config/arg_utils.py",
+      "bytes": 2805,
+      "sha256": "dcbc592f9e4ce15dc1be3e80dc7a57797aa40a313dd543affd369ea90ea36fee"
+    },
+    {
+      "path": "src/llamafactory/v1/config/data_args.py",
+      "bytes": 918,
+      "sha256": "1e19fb378bcaf8a499b7b9fe9125c1d3996eb38ed572d91bdfa60194f9961ea8"
+    },
+    {
+      "path": "src/llamafactory/v1/config/model_args.py",
+      "bytes": 2741,
+      "sha256": "dbdaab22c37b9a4ee96a9b26426d9496ddd81139bcb0c66aed52a1256fcd54fc"
+    },
+    {
+      "path": "src/llamafactory/v1/config/sample_args.py",
+      "bytes": 983,
+      "sha256": "190af49f3a39302231dbb63a5bf025306dc9c72ae86be51922d6c1c191a3422f"
+    },
+    {
+      "path": "src/llamafactory/v1/config/training_args.py",
+      "bytes": 4659,
+      "sha256": "fd1c0edc43656469a2781c66820be9af7e1a2e8a1df9ffd43e5cd31950c64e65"
+    },
+    {
+      "path": "src/llamafactory/v1/core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/core/base_sampler.py",
+      "bytes": 2087,
+      "sha256": "7da8bfc503015242ea55da6ecc4255c577877b86cf44c8d7340fbd4a32edf36f"
+    },
+    {
+      "path": "src/llamafactory/v1/core/base_trainer.py",
+      "bytes": 15489,
+      "sha256": "25599a73d19d39ccc1494f66193bb52dfd6b439dd7c0cd646dc467b819d8eed0"
+    },
+    {
+      "path": "src/llamafactory/v1/core/data_engine.py",
+      "bytes": 7419,
+      "sha256": "eb35193c4118cda11a91bb4f133b9ab6cc12eccadedb2483b2c132fa3792aa06"
+    },
+    {
+      "path": "src/llamafactory/v1/core/model_engine.py",
+      "bytes": 8112,
+      "sha256": "1993511f408004c16d6b397df6574e05987d2b5d4d124a5d2d1cd9aee36ec5fc"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/batching.py",
+      "bytes": 9725,
+      "sha256": "8a07450d9760cfc0ac2ca89516bce1e9c34bc2a030c59360541ab3c3e943d19c"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/callback.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/checkpoint.py",
+      "bytes": 12938,
+      "sha256": "2802a32774cb6dacad64edee4309b225234cecd71edd9c5bd21bdc4f1d2f4cff"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/inference_engine.py",
+      "bytes": 3775,
+      "sha256": "925840c109f0d965a06cccd97bb2584d88751960a151093ad8ea04ce69ac5321"
+    },
+    {
+      "path": "src/llamafactory/v1/core/utils/rendering.py",
+      "bytes": 7014,
+      "sha256": "d776401bccba1949b526eedb3145973e4c0a265d859e1d87d7f092156358557a"
+    },
+    {
+      "path": "src/llamafactory/v1/launcher.py",
+      "bytes": 6593,
+      "sha256": "3610efead71b7bd49a066406b5827696cc83c5703b9c556a7a7fd62cd1c464b0"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/data_plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/data_plugins/converter.py",
+      "bytes": 7045,
+      "sha256": "8437d8e55ef7a608c5f74450766898eb7591891cbd219095f61dab9e63e712b6"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/data_plugins/loader.py",
+      "bytes": 3682,
+      "sha256": "69ba8632ace5906699b23619d007a951d5c0a819e0c21e623f2136e56ce99fa7"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/add_token.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/deepspeed_utils.py",
+      "bytes": 4701,
+      "sha256": "82cfb283140063de7fc5a2d99189e4e69a8a90ab86d4676dc424d66ce18bb996"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/initialization.py",
+      "bytes": 1343,
+      "sha256": "8ea42fdaa298caa05d38f23cffc865c72ec0eca1cd283a85e99910a69b76fc25"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/base.py",
+      "bytes": 3089,
+      "sha256": "69a2b229a5486a54bfeb803c0a6c6a10279744eba3fa57af78edd40aa78b414a"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/interface.py",
+      "bytes": 6506,
+      "sha256": "0ef7c995c34a01c22f77ac5f8e59ea672ee7c70cb279e6b8ca40ab996ae5992f"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/liger_kernel_ops.py",
+      "bytes": 5793,
+      "sha256": "3c88670b77fd315e49e5b65848f65aaee61929fd098500508624e15beb998ea3"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/cuda_fused_moe.py",
+      "bytes": 15400,
+      "sha256": "4ad19df6484e12f7e66cd76f85a7cc90404a3ffac9a08645a5426d6fc1be202a"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_fused_moe.py",
+      "bytes": 12408,
+      "sha256": "7aab2930005ce7f619203d44bed56132fa687524eac990de9b29c0aca20cfb2e"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/npu_swiglu.py",
+      "bytes": 5109,
+      "sha256": "af165fe5d7a2aba6bbdc513a077ece3f958eeb969d5c7ec8da4d43536cbc671a"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/mlp/triton_grouped_gemm.py",
+      "bytes": 13437,
+      "sha256": "4632e61a49c1606dbba9d1feebc448a9a8815ac04452ae381c9d4e3fe5d19d88"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/rms_norm/npu_rms_norm.py",
+      "bytes": 5942,
+      "sha256": "ea0efd69653afa8f999513f7e3bbad1c671f0d18f85429cc223dd7993505cdab"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/ops/rope/npu_rope.py",
+      "bytes": 6983,
+      "sha256": "7e3e1a27fd57a1e8fc1abf18b5f89c0770456abd032d687ba6e0b26c94d1d95b"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/kernels/registry.py",
+      "bytes": 3170,
+      "sha256": "91348c7e7710d2c85bc0344d51d3518d12178f02a069b0206aa2214f2945e64d"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/parallelization/seq_comm.py",
+      "bytes": 2085,
+      "sha256": "1fe9683d21f44f0cbf48af9d7e3ecea70cc2877dd84d6b719860b675c7eea343"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/parallelization/sequence_parallel.py",
+      "bytes": 7654,
+      "sha256": "a298595a09b114ceaddf4b4aca2503c890d24b77aafcd8fbdfdf872005ce7eb9"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/parallelization/ulysses.py",
+      "bytes": 6182,
+      "sha256": "f8f6d92c03f4f9bfcc4eab240c854d775cc5c001fede15429f29f528f83f3220"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/peft.py",
+      "bytes": 12529,
+      "sha256": "a3d4640d054efd0efbfc871717f778f8ba45eebdce722c8dd1d7a654b8b2e388"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/quantization.py",
+      "bytes": 5091,
+      "sha256": "4be87847a756091e86754b41c242dd11c33e0d5616bc368c3929917938fb466f"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/rendering.py",
+      "bytes": 2011,
+      "sha256": "34d8fa2292107ac3a203e3be6195b94880fdad29604ad8d63942400d66d1de56"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/templates/__init__.py",
+      "bytes": 586,
+      "sha256": "1aa7b1fb0d494e319185345e59f2cffa981e965f63f1e126698cb49e330c7891"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/templates/qwen3.py",
+      "bytes": 9497,
+      "sha256": "ad8e36725f2367fa5beafe0459de7da15efa8fb2b2158f02801fdaf4d61084cc"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/model_plugins/templates/qwen3_nothink.py",
+      "bytes": 8002,
+      "sha256": "91af77002d4559466fa8ea493018344bc525e51cdae9caf4147322201f6cbff8"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/sampler_plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/sampler_plugins/vllm.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/batching.py",
+      "bytes": 7615,
+      "sha256": "66df220d08cd861ef48692713186864f465c31f86f2d092da69af1af88296cb3"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/distributed/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/distributed/deepspeed.py",
+      "bytes": 6069,
+      "sha256": "a303eb186b6f94e851c43088907a885a76b6a759372048d3db0b4b788daa6736"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/distributed/fsdp2.py",
+      "bytes": 28494,
+      "sha256": "ebf4bf9e1798b21a1981e59325ffec1b05d9da0b509e9460803d3c677d2f4478"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/distributed/hub.py",
+      "bytes": 3331,
+      "sha256": "6e9fa6667082934ccb2aa77bb4071be2e411b47dd6b4f4864da9a6f0f76ef1c0"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/lr_scheduler.py",
+      "bytes": 674,
+      "sha256": "4cce929ca45628729641fe72126ffd92ad2447311417983c62329020dbb3a5a8"
+    },
+    {
+      "path": "src/llamafactory/v1/plugins/trainer_plugins/optimizer.py",
+      "bytes": 672,
+      "sha256": "71bea57342152e9293dc0b34c232a2212f734178dba40f1601101d1e82c7306f"
+    },
+    {
+      "path": "src/llamafactory/v1/samplers/cli_sampler.py",
+      "bytes": 4296,
+      "sha256": "c68db64d282716b0daae00a53837a3ff3131c9fba5b3dac662245bb7ef13cd6d"
+    },
+    {
+      "path": "src/llamafactory/v1/trainers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/trainers/dpo_trainer.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/trainers/rm_trainer.py",
+      "bytes": 7460,
+      "sha256": "138150197bb673890a18a6efba8e8e01a76ae74269e6fbfcc821ad2e8884716c"
+    },
+    {
+      "path": "src/llamafactory/v1/trainers/sft_trainer.py",
+      "bytes": 1916,
+      "sha256": "9bdd1141c1e951592f5a188bd875a070ec90d9083231d911f159884620d604d9"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/callbacks/__init__.py",
+      "bytes": 815,
+      "sha256": "e7ba9ea0c8e5a2c19e3c3773875916c671feec91e42cf410009946b4a9fd4186"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/callbacks/logging_callback.py",
+      "bytes": 2206,
+      "sha256": "2d6cb3ab21a8af48d39c02a3188edc521d143db85691c0a95845cde5ce91e3fe"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/callbacks/trainer_callback.py",
+      "bytes": 5917,
+      "sha256": "6d4ced1e99b904b62bc55b0ef3b930e71069cacbf67946dfe38de9753fe9b65b"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/constants.py",
+      "bytes": 607,
+      "sha256": "3c131b4fb28f9b3f7dcd9a7901108c01df845b5b0bc70174b7d04d904ac983a8"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/dtype.py",
+      "bytes": 3353,
+      "sha256": "1184f32c9d1f46187ae7e9b98b89b342487e8281e067076f62e1f6fce14d8710"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/env.py",
+      "bytes": 1142,
+      "sha256": "1a692278bb2dbf083976c244accf7f76f3aa9f4dfa92d34710e54c6a39985dad"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/helper.py",
+      "bytes": 2992,
+      "sha256": "941facb693c341dd333c1f1d64c4b60baa06a6283eb205ff3837ce1b41294c92"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/logging.py",
+      "bytes": 4062,
+      "sha256": "ff5bee9e15ef900cd56a4bf6a794ab6a22e116ec0b51ff40e986f5141099403f"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/objects.py",
+      "bytes": 2514,
+      "sha256": "1ca50885926daba8b651bdd5d77167eaa5740840733478932e3a3112856614eb"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/packages.py",
+      "bytes": 2282,
+      "sha256": "f29693ba5a5be8dc9bd4fae421d5d3143e178ce845a89bf0e385bf7f8bc2aaae"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/plugin.py",
+      "bytes": 3137,
+      "sha256": "595e2db1e3edaaccce8fdea46ee5726c12f2132f85864b638df36eb748065682"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/pytest.py",
+      "bytes": 1182,
+      "sha256": "cc371baf5f8a153585f32358e49d12f42ce7972643d0c10af69a246a8745d521"
+    },
+    {
+      "path": "src/llamafactory/v1/utils/types.py",
+      "bytes": 6020,
+      "sha256": "d124ca46ab2931255c85fbd56c6e5b43bd52c904ec2da69bdcec1f5a29ea99ae"
+    },
+    {
+      "path": "src/llamafactory/webui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/llamafactory/webui/chatter.py",
+      "bytes": 9126,
+      "sha256": "f0b33a0db4489f74970849104430bfa9914fdbb8801c04dd10eeba78a190fe4b"
+    },
+    {
+      "path": "src/llamafactory/webui/common.py",
+      "bytes": 9534,
+      "sha256": "e98eb892549c2e47dc1553906c3c4849a85995a2c8be6a10b8f9c8bd3d27487e"
+    },
+    {
+      "path": "src/llamafactory/webui/components/__init__.py",
+      "bytes": 1004,
+      "sha256": "886caf84a6d5a4b0f9d4bb2f81b74b567bb9c32c40fbf34d58c0204309b70b5d"
+    },
+    {
+      "path": "src/llamafactory/webui/components/chatbot.py",
+      "bytes": 4694,
+      "sha256": "de4e75ce01838a791fe4f781e3ab56fd64b4b2eefd5b4f7ac91da605dedfa20f"
+    },
+    {
+      "path": "src/llamafactory/webui/components/data.py",
+      "bytes": 4497,
+      "sha256": "0981ffa2550840115f12fce36e6a8d94fd05134242f4e6639df4e504895fca87"
+    },
+    {
+      "path": "src/llamafactory/webui/components/eval.py",
+      "bytes": 3454,
+      "sha256": "996ec48471731280b0eab446f30619861f42504380ab55536307baea0b101f7b"
+    },
+    {
+      "path": "src/llamafactory/webui/components/export.py",
+      "bytes": 5768,
+      "sha256": "4478048c942543cd5cfbd99defca8c21401f3c1b2c634a49602888eff64f7eda"
+    },
+    {
+      "path": "src/llamafactory/webui/components/footer.py",
+      "bytes": 1457,
+      "sha256": "4ce0e8d322c59c2c5dd9789d97865001b65049670df1a49c4895724dd7b129af"
+    },
+    {
+      "path": "src/llamafactory/webui/components/infer.py",
+      "bytes": 2568,
+      "sha256": "1b53c34c6096733c910a7503e8e887ce2587fcb10dcc29d5234ce772f410b652"
+    },
+    {
+      "path": "src/llamafactory/webui/components/top.py",
+      "bytes": 3896,
+      "sha256": "fbfb16c63ceaf9adfdd518ae7a11bbb12e43cfc1397ee5024f4fbb1ce74b14bd"
+    },
+    {
+      "path": "src/llamafactory/webui/components/train.py",
+      "bytes": 17825,
+      "sha256": "e9a7102afe64460882096ec6056a0af9bda5794bf0389373a204da6fdc9fe0c0"
+    },
+    {
+      "path": "src/llamafactory/webui/control.py",
+      "bytes": 8172,
+      "sha256": "1377c24209469dffdf0c3b3bc7576cab181a26da4fae734f4de6ab0280b78dbe"
+    },
+    {
+      "path": "src/llamafactory/webui/css.py",
+      "bytes": 1660,
+      "sha256": "6291fd0721301dd7d97e3ea45bbd049b790093d2bc183582d441b8ba9beb8af7"
+    },
+    {
+      "path": "src/llamafactory/webui/engine.py",
+      "bytes": 3601,
+      "sha256": "a556375e7e6b532dcf9b4dd670eb68bd9ca26d96dc88eece09c727386404b548"
+    },
+    {
+      "path": "src/llamafactory/webui/interface.py",
+      "bytes": 4104,
+      "sha256": "2a7cb77e442137d92d361eed95d430e362b57a006acb49750d8049b5f740b5d8"
+    },
+    {
+      "path": "src/llamafactory/webui/locales.py",
+      "bytes": 108294,
+      "sha256": "76776d2f4202fb13b7bad2d6a2bd493a2ff01b181482e05bc085de06abc2f76c"
+    },
+    {
+      "path": "src/llamafactory/webui/manager.py",
+      "bytes": 2602,
+      "sha256": "206b7d13a1074be0f1cd00c1d3752aaadade753fb1d846bd9e9322fbc21e3158"
+    },
+    {
+      "path": "src/llamafactory/webui/runner.py",
+      "bytes": 22585,
+      "sha256": "62bc37a0055d5a97e6e4e05a3bc9405b7b5f06a994b983fe17ce495560f458e7"
+    },
+    {
+      "path": "src/webui.py",
+      "bytes": 1158,
+      "sha256": "bbea39f6ba173357e75e01c8f739f87d784329182e9e1682faecf9578ef619d6"
+    },
+    {
+      "path": "tests/__pycache__/test_release.cpython-312.pyc",
+      "bytes": 8938,
+      "sha256": "c02a9f68d39bec644b7c1f2b816abce0b087c0e1b1ff5d6da29d9fabbee45fe5"
+    },
+    {
+      "path": "tests/check_license.py",
+      "bytes": 1218,
+      "sha256": "a7d212bbb98cb94c76116eae9d01fdb3e19d0752530be9113e4ecbf3c74b6fb8"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 6697,
+      "sha256": "5e9dfd598e129354eb0faa1148ca204d0f3dc2fc3dcebab9f791027b981ee41a"
+    },
+    {
+      "path": "tests/data/processor/test_feedback.py",
+      "bytes": 2525,
+      "sha256": "73024168a71727c19fa6e6ba4fc700f853009e4d0d8b4eadb68fb1adb04ea52e"
+    },
+    {
+      "path": "tests/data/processor/test_pairwise.py",
+      "bytes": 3898,
+      "sha256": "b808a52878c9f563cc9c915325434f590a3c170ea7df30a1a0b883c6635317de"
+    },
+    {
+      "path": "tests/data/processor/test_processor_utils.py",
+      "bytes": 1203,
+      "sha256": "3adf0ce7e13bbd2c02d370a6e55fb7a8a113a558fb8fef4297dd48ce3a2a97d8"
+    },
+    {
+      "path": "tests/data/processor/test_supervised.py",
+      "bytes": 5649,
+      "sha256": "ff26b39cf3dfbf1d801e9627a6e9c0f41914049fed1934fdfdfe59c0ea6adfb0"
+    },
+    {
+      "path": "tests/data/processor/test_unsupervised.py",
+      "bytes": 2522,
+      "sha256": "ae84e1689b2b33a4c15877e224e028a257f9a905dba2a6d1df1dd38434765e51"
+    },
+    {
+      "path": "tests/data/test_collator.py",
+      "bytes": 13665,
+      "sha256": "31c4d518f5c6aa0b4b6ef9355b2f34dff0fe4c7bf5f0014c279f85c9a0df02f2"
+    },
+    {
+      "path": "tests/data/test_converter.py",
+      "bytes": 2447,
+      "sha256": "9af2b01de3c435a0a3a8db9370b45fcea8a5de69bd2e5bc00c574cbb8aeb7dee"
+    },
+    {
+      "path": "tests/data/test_formatter.py",
+      "bytes": 15341,
+      "sha256": "e33c575858fde07968885ca6196fa54318c85df7b44ebcc9a4bc1ca5d9659424"
+    },
+    {
+      "path": "tests/data/test_loader.py",
+      "bytes": 1956,
+      "sha256": "453919ef36065270f960ee3a01ca21ff8ced696883702547c5ca9083d45f895d"
+    },
+    {
+      "path": "tests/data/test_mm_plugin.py",
+      "bytes": 21527,
+      "sha256": "1437fc49b489f59b082af0bf1882dcab87c53265a7626cccb712c90c809a69b3"
+    },
+    {
+      "path": "tests/data/test_template.py",
+      "bytes": 17464,
+      "sha256": "119c955070c93adfc5128f799ea3913f38b0ded0f8547925c673f12dad345df0"
+    },
+    {
+      "path": "tests/e2e/test_chat.py",
+      "bytes": 1415,
+      "sha256": "1024f08db4726356014f4a099658ebfb89729e72c50c07c782343d590d901350"
+    },
+    {
+      "path": "tests/e2e/test_sglang.py",
+      "bytes": 2038,
+      "sha256": "84473e8b957865f23238a9d43c2f3842673eb498c90e8936aec96a95d2b6a897"
+    },
+    {
+      "path": "tests/e2e/test_train.py",
+      "bytes": 2238,
+      "sha256": "25b57e3a92fe8dc1dc338a4780cc0916a789c5834c9124e852d7987bfe7e21cb"
+    },
+    {
+      "path": "tests/eval/test_eval_template.py",
+      "bytes": 3102,
+      "sha256": "04173ff5475143c184e69777c94d5082a19177dc0f1713096c379f5fe9c2570a"
+    },
+    {
+      "path": "tests/model/model_utils/test_add_tokens.py",
+      "bytes": 1554,
+      "sha256": "fd90a18920bdf1c11308f98234f21c4ecfbca516b003a880843a02d87d74f9b8"
+    },
+    {
+      "path": "tests/model/model_utils/test_attention.py",
+      "bytes": 1956,
+      "sha256": "a8a63685a8ed2cb92627d7c9622306fa9d9334706ef078bd733ba904705bb327"
+    },
+    {
+      "path": "tests/model/model_utils/test_checkpointing.py",
+      "bytes": 2466,
+      "sha256": "b905790bc32bb69e37c8b2339bb2b5ba20d2167ce3f683dc21ce77a2ad14af3e"
+    },
+    {
+      "path": "tests/model/model_utils/test_misc.py",
+      "bytes": 1531,
+      "sha256": "662abf4f0d8709841ba2776e4c266903ca38d7a5236641acb000c55e257c485e"
+    },
+    {
+      "path": "tests/model/model_utils/test_packing.py",
+      "bytes": 2141,
+      "sha256": "8f55134b4c16d30961d2ce06b182b44592150c113ee43b3b2b44ed1fb1760295"
+    },
+    {
+      "path": "tests/model/model_utils/test_visual.py",
+      "bytes": 5126,
+      "sha256": "ea5b9e6fa91827f235a1668034115acc2fa3bed59c7d13dd129109162c4926db"
+    },
+    {
+      "path": "tests/model/test_base.py",
+      "bytes": 1407,
+      "sha256": "051f1d507c50c00a2026e733a1eb51cfb5db3acc2aa7155989ee04f450882eaf"
+    },
+    {
+      "path": "tests/model/test_freeze.py",
+      "bytes": 2392,
+      "sha256": "b38e0981a20736e0ccb71f2795191d5307f1da120f8d3cb0775fd8bd3606d117"
+    },
+    {
+      "path": "tests/model/test_full.py",
+      "bytes": 1646,
+      "sha256": "1065c32368b1bdc60e7b508d1c9146b0de6dad3337f5f9dc33235689b2670fd0"
+    },
+    {
+      "path": "tests/model/test_lora.py",
+      "bytes": 3709,
+      "sha256": "d3ee639012f845054b0edbb8ecc532c9a2aeee5f71d030558fe8d20eb785b809"
+    },
+    {
+      "path": "tests/model/test_pissa.py",
+      "bytes": 2138,
+      "sha256": "3a9ec2e09d6bb1a2029257d856237fd32076ac36a47ce7ce511fa347080ae88c"
+    },
+    {
+      "path": "tests/train/test_sft_trainer.py",
+      "bytes": 3343,
+      "sha256": "e49ad1ef3241eb34fd8bacad0273ab97279abdf44cf86a1b8f175f289fd16750"
+    },
+    {
+      "path": "tests_v1/accelerator/test_interface.py",
+      "bytes": 2351,
+      "sha256": "4e1e8cffff898703780c1bcb1077ec5d912871f8c79fa62b8a2453211e6de895"
+    },
+    {
+      "path": "tests_v1/config/test_args_parser.py",
+      "bytes": 2546,
+      "sha256": "ec94c857aecf23cb6d2ec6b929533db80c0672a4d74f1b8c74ceef1afe43b385"
+    },
+    {
+      "path": "tests_v1/conftest.py",
+      "bytes": 6896,
+      "sha256": "fc5dc539a76226f71fed56f3e54846d6bab381b2ec3696d8bab948d66130094d"
+    },
+    {
+      "path": "tests_v1/core/test_data_engine.py",
+      "bytes": 1275,
+      "sha256": "b2a16ed103d7e4deb51417d1cfd1197f45c02b34bbe7ec6835aa7659924fd945"
+    },
+    {
+      "path": "tests_v1/core/test_model_loader.py",
+      "bytes": 1853,
+      "sha256": "1be5217e770040ff93b6d8e7dfe0921cdddd6d6503ba3c9657bca7dd40e28995"
+    },
+    {
+      "path": "tests_v1/core/utils/test_batching.py",
+      "bytes": 7898,
+      "sha256": "002413f59a35efb655b2eb0868e99a40968bc707e994b42607c96a60fd23b7ee"
+    },
+    {
+      "path": "tests_v1/core/utils/test_rendering.py",
+      "bytes": 10527,
+      "sha256": "a2ec590274ed9c6c5c32190f7f23671a09241f0732a1fac6ec019eef6148f431"
+    },
+    {
+      "path": "tests_v1/plugins/data_plugins/test_converter.py",
+      "bytes": 5027,
+      "sha256": "54fcf5a8b37fb1dda0428e40a49d31073f0a82a70788676418a41c2635af5158"
+    },
+    {
+      "path": "tests_v1/plugins/model_plugins/test_init_plugin.py",
+      "bytes": 1810,
+      "sha256": "cca62d3ba31c976682c62226b727256dd8ff24a53805a5fc05eb548b22b036c9"
+    },
+    {
+      "path": "tests_v1/plugins/model_plugins/test_kernel_plugin.py",
+      "bytes": 3037,
+      "sha256": "a0204d90d2878e7b7e65f68ff9e5c9b7695d045c4c98f5966546c43ff6de4582"
+    },
+    {
+      "path": "tests_v1/plugins/model_plugins/test_peft.py",
+      "bytes": 5755,
+      "sha256": "3bf0e72df7cf2b2fe615bbe0ec02b96b4a9aaa341425f7fb5fb7e33541f71fb2"
+    },
+    {
+      "path": "tests_v1/plugins/model_plugins/test_quantization_plugin.py",
+      "bytes": 1827,
+      "sha256": "ec7e3adf335f66d2a73e8cbc096412b0dbf8389cc1dc28217a6a26df2adb80bd"
+    },
+    {
+      "path": "tests_v1/plugins/model_plugins/test_ulysses_cp.py",
+      "bytes": 2746,
+      "sha256": "6d2e93cd6e2a91bdd9dfb68a1de20488979c4fc14fe596179081222365dfad0b"
+    },
+    {
+      "path": "tests_v1/plugins/trainer_plugins/distributed/test_fsdp2.py",
+      "bytes": 3984,
+      "sha256": "b29a074fd4f0f8b1a9b7edda9cd88bed08a2b86a452c4ad7b69db854b116971d"
+    },
+    {
+      "path": "tests_v1/plugins/trainer_plugins/distributed/test_fsdp2_weight_convert.py",
+      "bytes": 5028,
+      "sha256": "62d29b002b476c9ace637c6734f5affd50184e3429acbd04662d33d87e02290f"
+    },
+    {
+      "path": "tests_v1/sampler/test_cli_sampler.py",
+      "bytes": 1500,
+      "sha256": "66f97d4178ab5bb7f3227841f0209ab44ffed1c5b37abb826cb0b909e52ca5cb"
+    },
+    {
+      "path": "tests_v1/trainers/test_fsdp2_sft_trainer.py",
+      "bytes": 2602,
+      "sha256": "870a7c32a599d5684a77995dbb82da87340f26942b7dac92d84813df927c1562"
+    }
+  ],
+  "registry_entries_removed": [
+    "alpaca_en_demo",
+    "alpaca_zh_demo",
+    "c4_demo",
+    "dpo_en_demo",
+    "dpo_zh_demo",
+    "glaive_toolcall_en_demo",
+    "glaive_toolcall_zh_demo",
+    "identity",
+    "kto_en_demo",
+    "mllm_audio_demo",
+    "mllm_demo",
+    "mllm_video_audio_demo",
+    "mllm_video_demo",
+    "wiki_demo"
+  ],
+  "date": "2026-12-02",
+  "local_recovery_archive": ".git/upstream-cleanup-backup-20261202.zip",
+  "protected_files_after_deletion": 1508,
+  "personal_configs_retained": 6,
+  "personal_dataset_registrations_retained": 15,
+  "additional_rounds": [
+    {
+      "round": 2,
+      "date": "2026-12-02",
+      "files": [
+        {
+          "path": ".DS_Store",
+          "bytes": 10244,
+          "sha256": "353308d217e0789c49eea6d6e136161fa999a5e42f49b64fa3ae2d04eb85a6e7",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "docs/.DS_Store",
+          "bytes": 10244,
+          "sha256": "83c26dea778356c59d67ef1ec85c747a88e5018b3b32e57cc0947be06492abee",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "paper/main.aux",
+          "bytes": 10390,
+          "sha256": "d15a4de17644432df976e83bdcfd703cba62d1978cb456323793f789b0df3fe4",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "paper/main.blg",
+          "bytes": 1279,
+          "sha256": "913b1633211cdadbd0f8f0ede4c4e841ca0f72c864ed77d6686f637aa330f35b",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "paper/main.fdb_latexmk",
+          "bytes": 29374,
+          "sha256": "b38bdff81909342d273a0cefa6615b273e6d385d50d799a2023928bb1c952b22",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "paper/main.fls",
+          "bytes": 41613,
+          "sha256": "bce47f0cbcbc7fa70c9f87445421c3666d457f2b54abf590413fe74f2c935155",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "paper/main.out",
+          "bytes": 7523,
+          "sha256": "e4871eeafe03e9ece58ce51149f7a44508acea4459d29e70eb0edefb8710afe0",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "src/llamafactory/hparams/evaluation_args.py",
+          "bytes": 2086,
+          "sha256": "f5072b9daeb0f6ba03986aabf0e76db1301fb6c5656af4c6c8674d63055f838c",
+          "kind": "upstream_code"
+        },
+        {
+          "path": "src/llamafactory/model/model_utils/packing.py",
+          "bytes": 3788,
+          "sha256": "cfca549feafe058b159dcbeba8b2f55ffaa6f6fbf89a47e83f07e8d067bd8849",
+          "kind": "upstream_code"
+        },
+        {
+          "path": "src/train.py",
+          "bytes": 790,
+          "sha256": "98cb41f90ab9d05476046ed38e7d113f29a8bd542fbe8301672eb3a8663732cf",
+          "kind": "upstream_code"
+        },
+        {
+          "path": "tests/__pycache__/test_release.cpython-312.pyc",
+          "bytes": 14909,
+          "sha256": "2dd3d3261deae1db2999a0903615004a9149cc132f4fec61e0be4690f9c0ca8b",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "tianchi/travel/src/__pycache__/io_utils.cpython-312.pyc",
+          "bytes": 5355,
+          "sha256": "f2bc267f6c9b9f49cd70db9c19d3d630d0d46897d35bf7804752c11379869fc9",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "tianchi/travel/src/__pycache__/task1_v3_utils.cpython-312.pyc",
+          "bytes": 15207,
+          "sha256": "55d2304a3e909d1c9dad8806672b5de5d5e1e28ab48d302637aea94c4cf0ac93",
+          "kind": "generated_metadata_or_cache"
+        },
+        {
+          "path": "tianchi/travel/test_b/src/__pycache__/task1_mve_common.cpython-312.pyc",
+          "bytes": 8709,
+          "sha256": "98889bdc2413255276e6cc6542ca77a807daa163b5d61077b04cfdf12c4061b8",
+          "kind": "generated_metadata_or_cache"
+        }
+      ],
+      "recovery_archive": ".git/upstream-cleanup-round2-20261202.zip"
+    }
+  ],
+  "total_removed_files": 338,
+  "total_removed_bytes": 10102814
+}

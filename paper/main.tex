@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\captionsetup{hypcap=false}
+
+\newcommand{\pending}[1]{\textit{[To complete: #1]}}
+\title{Multi-View Generative Extraction with Expert Verification\\
+for Tourism Knowledge Graph Construction}
+\author{Jingbin Zhang \\
+  East China Normal University \\
+  \texttt{jingbinzhang@stu.ecnu.edu.cn}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a generative system for tourism knowledge extraction at
+CCKS 2026. Four serializations of joint entity--relation generation provide
+candidates for an independent relation-description expert. Evidence-conditioned
+verification, repeated sampling and endpoint constraints produce structured
+text extractions. A visual branch combines shared and type-specific low-rank
+adaptation with vocabulary-aware attribute voting. The project records a
+B-board composite of 0.4946 and a third-prize award. We formalize the
+implemented algorithm and compare its design with generative extraction
+literature. Competition records are distinguished from training-set
+diagnostics; independent validation and component ablations remain to
+be completed.
+\end{abstract}
+
+\input{sections/introduction}
+\newpage
+\begin{center}
+\input{figures/background}
+\captionof{figure}{Tourism knowledge extraction from text and images.
+The background sketch uses synthetic examples.}
+\label{fig:background}
+\end{center}
+\input{sections/related_work}
+\clearpage
+\twocolumn[{
+\begin{center}
+\input{figures/framework}
+\captionof{figure}{System framework. The text and image branches use
+separate adapters and postprocessing; their structured outputs form the tourism
+knowledge graph. The diagram shows the recorded sampling configuration.}
+\label{fig:framework}
+\vspace{1em}
+\end{center}
+}]
+\input{sections/task_data}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/analysis}
+\input{sections/limitations}
+\input{sections/conclusion}
+
+\bibliography{references}
+\appendix
+\input{sections/appendix}
+\end{document}

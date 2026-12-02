@@ -1,0 +1,13 @@
+{
+  "mode": "type_multi",
+  "single_thresholds": {
+    "architectural_spot": 2,
+    "artifacts": 7,
+    "landscape": 8
+  },
+  "multi_thresholds": {
+    "architectural_spot": 2,
+    "artifacts": 5,
+    "landscape": 2
+  }
+}

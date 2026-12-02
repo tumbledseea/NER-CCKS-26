@@ -1,0 +1,8 @@
+# Minimal environment for Task1 vLLM inference.
+# Install CUDA torch from the PyTorch index first, then install this file.
+fire==0.7.1
+safetensors==0.7.0
+torch==2.10.0
+tqdm==4.67.3
+transformers==5.10.1
+vllm @ https://github.com/vllm-project/vllm/releases/download/v0.19.0/vllm-0.19.0-cp38-abi3-manylinux_2_31_x86_64.whl

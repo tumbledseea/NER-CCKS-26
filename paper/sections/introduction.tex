@@ -1,0 +1,13 @@
+\section{Introduction}
+CCKS 2026 Task 3\footnote{\url{https://tianchi.aliyun.com/competition/entrance/532477}}
+asks systems to build tourism knowledge graphs from text and images
+\citep{tianchi2026tourism}. A system must distinguish specific places,
+practices and people from broad categories, preserve relation direction
+and ground visual attributes in images. Valid JSON alone cannot ensure
+that the extracted facts are complete or supported.
+
+A shared extractor generates four serializations of each graph. A relation
+expert checks candidate edges against passage evidence, while type-specific
+visual adapters extract attributes from images. We describe the workflow,
+its fusion rules and the available evaluation records. The recorded B-board composite is 0.4946, with a third prize
+reported by the author. The contribution of each component remains to be measured. Figure~\ref{fig:background} illustrates the application.

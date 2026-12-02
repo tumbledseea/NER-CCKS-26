@@ -1,0 +1,67 @@
+\section{Synthetic Serialization Example}
+\label{app:views}
+For illustration, let the entity list contain \texttt{DemoBridge} and
+\texttt{DemoTown}, and let the relation be
+$(\texttt{DemoBridge},\texttt{located\_in},\texttt{DemoTown})$.
+The following abbreviated relation payloads express the same direction;
+the entity list is omitted here to keep the examples compact.
+
+\paragraph{Standard relation dictionary.}
+\begin{quote}\small\ttfamily
+subject: DemoBridge\\
+description: located\_in\\
+object: DemoTown
+\end{quote}
+\paragraph{Triple array.}
+\begin{quote}\small\ttfamily
+[DemoBridge, located\_in, DemoTown]
+\end{quote}
+\paragraph{Subject grouping.}
+\begin{quote}\small\ttfamily
+subject: DemoBridge\\
+items: [(located\_in, DemoTown)]
+\end{quote}
+\paragraph{Object grouping.}
+\begin{quote}\small\ttfamily
+object: DemoTown\\
+items: [(DemoBridge, located\_in)]
+\end{quote}
+These are explanatory sketches, not literal JSON files used for training.
+The implementation writes complete valid JSON and restores the same
+canonical subject--description--object structure during parsing.
+
+\section{Prompt Roles and Supervision}
+The joint extraction instruction specifies fine-grained tourism entities,
+excludes broad category words and unsupported explanatory phrases, and
+requires relation endpoints to correspond to the emitted entities. Each
+view adds its output organization. Judgment and repair instructions instead
+take an explicit candidate list, teaching inclusion and correction decisions.
+
+The relation instruction asks whether the supplied directed subject/object
+pair has a relation that should be submitted, using the passage and local
+evidence. Its output contains a Boolean decision, concise description and
+evidence. It discourages encyclopedic expansion and treats an unsupported
+reversed direction as negative. This is direct structured prediction; a
+chain-of-thought trace is not required.
+
+The visual instruction supplies the entity type, the field names and
+single/multiple cardinalities. It asks for visually observable properties,
+and its SFT form does not inject the full candidate vocabulary. Vocabulary
+mapping occurs later. Complete Chinese prompt strings remain available
+in the released source utilities; the examples in this appendix explain
+their roles without claiming new prompt-variant experiments.
+
+\section{Reproduction Artifacts to Record}
+For a complete future release, attach original-document split IDs or hashes,
+all derived-data generation settings, resolved training/inference
+configurations, base-model revisions, adapter hashes and environment locks.
+Record whether structural guidance was available: the supplied inference
+code can warn and fall back to unconstrained decoding if the installed
+vLLM lacks its expected guidance API. Record the exact vote configuration
+and whether historical short-description supplementation was applied.
+
+The default Task2 vote thresholds and historical grid-selected thresholds
+are different configurations. Neither their filenames nor a cached final
+submission alone establish the checkpoint and postprocessing version that
+produced the official score. Fresh inference outputs, historical cached
+outputs and training diagnostics should each retain their own provenance.

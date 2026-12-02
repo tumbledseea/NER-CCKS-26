@@ -1,0 +1,68 @@
+\begin{thebibliography}{13}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{{Alibaba Cloud Tianchi}(2026)}]{tianchi2026tourism}
+{Alibaba Cloud Tianchi}. 2026.
+\newblock \href {https://tianchi.aliyun.com/competition/entrance/532477} {{CCKS} 2026 task 3: Cross-modal knowledge graph construction for cultural tourism}.
+
+\bibitem[{Hu et~al.(2021)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and Chen}]{hu2021lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu~Wang, and Weizhu Chen. 2021.
+\newblock \href {https://arxiv.org/abs/2106.09685} {{LoRA}: Low-rank adaptation of large language models}.
+\newblock \emph{arXiv preprint arXiv:2106.09685}.
+
+\bibitem[{Huguet~Cabot and Navigli(2021)}]{huguet-cabot-navigli-2021-rebel-relation}
+Pere-Llu{\'i}s Huguet~Cabot and Roberto Navigli. 2021.
+\newblock \href {https://doi.org/10.18653/v1/2021.findings-emnlp.204} {{REBEL}: Relation extraction by end-to-end language generation}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2021}, pages 2370--2381, Punta Cana, Dominican Republic. Association for Computational Linguistics.
+
+\bibitem[{Jiao et~al.(2023)Jiao, Zhong, Li, Zhao, Ouyang, Ji, and Han}]{jiao-etal-2023-instruct}
+Yizhu Jiao, Ming Zhong, Sha Li, Ruining Zhao, Siru Ouyang, Heng Ji, and Jiawei Han. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.emnlp-main.620} {Instruct and extract: Instruction tuning for on-demand information extraction}.
+\newblock In \emph{Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing}, pages 10030--10051, Singapore. Association for Computational Linguistics.
+
+\bibitem[{Josifoski et~al.(2022)Josifoski, De~Cao, Peyrard, Petroni, and West}]{josifoski-etal-2022-genie}
+Martin Josifoski, Nicola De~Cao, Maxime Peyrard, Fabio Petroni, and Robert West. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.naacl-main.342} {{G}en{IE}: Generative information extraction}.
+\newblock In \emph{Proceedings of the 2022 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies}, pages 4626--4643, Seattle, United States. Association for Computational Linguistics.
+
+\bibitem[{Li et~al.(2024)Li, Zeng, Zuo, Ren, Liu, Su, Guo, Liu, Li, Hu, Bai, Li, Liu, Yang, Jin, Guo, and Cheng}]{li-etal-2024-knowcoder}
+Zixuan Li, Yutao Zeng, Yuxin Zuo, Weicheng Ren, Wenxuan Liu, Miao Su, Yucan Guo, Yantao Liu, Xiang Li, Zhilei Hu, Long Bai, Wei Li, Yidan Liu, Pan Yang, Xiaolong Jin, Jiafeng Guo, and Xueqi Cheng. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.acl-long.475} {{K}now{C}oder: Coding structured knowledge into {LLM}s for universal information extraction}.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 8758--8779, Bangkok, Thailand. Association for Computational Linguistics.
+
+\bibitem[{Lu et~al.(2022{\natexlab{a}})Lu, Bartolo, Moore, Riedel, and Stenetorp}]{lu-etal-2022-fantastically}
+Yao Lu, Max Bartolo, Alastair Moore, Sebastian Riedel, and Pontus Stenetorp. 2022{\natexlab{a}}.
+\newblock \href {https://doi.org/10.18653/v1/2022.acl-long.556} {Fantastically ordered prompts and where to find them: Overcoming few-shot prompt order sensitivity}.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 8086--8098, Dublin, Ireland. Association for Computational Linguistics.
+
+\bibitem[{Lu et~al.(2022{\natexlab{b}})Lu, Liu, Dai, Xiao, Lin, Han, Sun, and Wu}]{lu-etal-2022-unified}
+Yaojie Lu, Qing Liu, Dai Dai, Xinyan Xiao, Hongyu Lin, Xianpei Han, Le~Sun, and Hua Wu. 2022{\natexlab{b}}.
+\newblock \href {https://doi.org/10.18653/v1/2022.acl-long.395} {Unified structure generation for universal information extraction}.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 5755--5772, Dublin, Ireland. Association for Computational Linguistics.
+
+\bibitem[{Wang et~al.(2022)Wang, Liu, Chen, Hong, Tang, and Song}]{wang-etal-2022-deepstruct}
+Chenguang Wang, Xiao Liu, Zui Chen, Haoyun Hong, Jie Tang, and Dawn Song. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.findings-acl.67} {{D}eep{S}truct: Pretraining of language models for structure prediction}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2022}, pages 803--823, Dublin, Ireland. Association for Computational Linguistics.
+
+\bibitem[{Wang et~al.(2023)Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, and Zhou}]{wang2023selfconsistency}
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed~Chi, Sharan Narang, Aakanksha Chowdhery, and Denny Zhou. 2023.
+\newblock \href {https://arxiv.org/abs/2203.11171} {Self-consistency improves chain of thought reasoning in language models}.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Zhang et~al.(2024)Zhang, Fei, Wang, Wu, Cao, Li, and Zhang}]{zhang-etal-2024-recognizing}
+Meishan Zhang, Hao Fei, Bin Wang, Shengqiong Wu, Yixin Cao, Fei Li, and Min Zhang. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.findings-acl.863} {Recognizing everything from all modalities at once: Grounded multimodal universal information extraction}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2024}, pages 14498--14511, Bangkok, Thailand. Association for Computational Linguistics.
+
+\bibitem[{Zheng et~al.(2024)Zheng, Zhang, Zhang, Ye, and Luo}]{zheng-etal-2024-llamafactory}
+Yaowei Zheng, Richong Zhang, Junhao Zhang, Yanhan Ye, and Zheyan Luo. 2024.
+\newblock \href {https://aclanthology.org/2024.acl-demos.38/} {{LlamaFactory}: Unified efficient fine-tuning of 100+ language models}.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)}, pages 400--410. Association for Computational Linguistics.
+
+\bibitem[{Zhong and Chen(2021)}]{zhong-chen-2021-frustratingly}
+Zexuan Zhong and Danqi Chen. 2021.
+\newblock \href {https://doi.org/10.18653/v1/2021.naacl-main.5} {A frustratingly easy approach for entity and relation extraction}.
+\newblock In \emph{Proceedings of the 2021 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies}, pages 50--61, Online. Association for Computational Linguistics.
+
+\end{thebibliography}
